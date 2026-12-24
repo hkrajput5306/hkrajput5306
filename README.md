@@ -1,4 +1,3 @@
-
 <!-- ═══════════════ PROFILE HERO ═══════════════ -->
 
 <p align="center">
@@ -614,24 +613,100 @@ Ensuring application reliability through structured testing and browser automati
 
 ---
 
-<!-- ================= CURRENT FOCUS ================= -->
 
-## 🎯 Current Focus
+<!-- ═══════════════ CURRENT FOCUS ═══════════════ -->
 
-<div align="center">
+## Current Focus
 
-| Domain | Focus |
-|:---:|:---|
-| 💻 Software Development | Building Full Stack Applications |
-| ⚙️ Backend Engineering | Java & Spring Boot |
-| 🤖 Artificial Intelligence | Machine Learning & Deep Learning |
-| 🧪 Quality Engineering | Selenium, Cucumber & TestNG |
-| 🧩 Problem Solving | Data Structures & Algorithms |
-| 🔧 Version Control | Git & GitHub |
+<sub>THE NEXT CHAPTER &nbsp;/&nbsp; LEARNING · BUILDING · EVOLVING</sub>
 
-</div>
+<br/>
+
+<!-- 01 / FULL STACK DEVELOPMENT -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=01%20%2F%20Full%20Stack%20Development&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+
+<img align="right" height="36" src="https://skillicons.dev/icons?i=react,js,vite&theme=dark"/>
+
+Building modern, responsive and interactive web applications.
+
+<sub>React &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Component Architecture &nbsp;·&nbsp; REST APIs</sub>
 
 ---
+
+<!-- 02 / BACKEND ENGINEERING -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=02%20%2F%20Backend%20Engineering&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+
+<img align="right" height="36" src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark"/>
+
+Developing structured backend systems and database-driven applications.
+
+<sub>Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; REST APIs &nbsp;·&nbsp; Data Persistence</sub>
+
+---
+
+<!-- 03 / ARTIFICIAL INTELLIGENCE -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=03%20%2F%20Artificial%20Intelligence&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+
+<img align="right" height="36" src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark"/>
+
+Exploring intelligent models and practical applications of artificial intelligence.
+
+<sub>Machine Learning &nbsp;·&nbsp; Deep Learning &nbsp;·&nbsp; Computer Vision</sub>
+
+---
+
+<!-- 04 / QUALITY ENGINEERING -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=04%20%2F%20Quality%20Engineering&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+
+<img align="right" height="36" src="https://skillicons.dev/icons?i=selenium,maven&theme=dark"/>
+
+Improving application reliability through structured testing and automation.
+
+<sub>Selenium &nbsp;·&nbsp; Cucumber &nbsp;·&nbsp; TestNG &nbsp;·&nbsp; BDD</sub>
+
+---
+
+<!-- 05 / ALGORITHMIC THINKING -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=05%20%2F%20Algorithmic%20Thinking&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+
+<img align="right" height="26" src="https://img.shields.io/badge/LeetCode-132B38?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+
+Strengthening logical thinking and developing efficient algorithmic solutions.
+
+<sub>Data Structures &nbsp;·&nbsp; Algorithms &nbsp;·&nbsp; Complexity Analysis</sub>
+
+---
+
+<!-- 06 / DEVELOPMENT WORKFLOW -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=06%20%2F%20Development%20Workflow&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+
+<img align="right" height="36" src="https://skillicons.dev/icons?i=git,github&theme=dark"/>
+
+Practicing collaborative development and effective version control.
+
+<sub>Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; Branching &nbsp;·&nbsp; Merging</sub>
+
+<br clear="both"/>
+
+<!-- SECTION CLOSING -->
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=45&text=Always%20learning.%20Always%20building.&fontSize=23&fontColor=38BDF8&fontAlignY=50"/>
+</p>
+
+<p align="center">
+  <sub>PROGRESS THROUGH PRACTICE &nbsp;✦&nbsp; GROWTH THROUGH CONSISTENCY</sub>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+
+<!-- ═══════════════ END OF CURRENT FOCUS ═══════════════ -->
 
 
 <!-- ═══════════════ DEVELOPMENT PHILOSOPHY ═══════════════ -->
