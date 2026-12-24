@@ -39,37 +39,6 @@
 - 🌱 Continuously learning and improving.
 - 🎯 Focused on problem-solving and clean code.
 
-<br clear="both"/>
-
-```java
-public class Hemant {
-
-    String name = "Hemant Kumar";
-    String location = "India";
-    String role = "Software Developer";
-
-    String[] interests = {
-        "Full Stack Development",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Software Engineering",
-        "Problem Solving"
-    };
-
-    String[] currentlyLearning = {
-        "Advanced Java",
-        "Spring Boot",
-        "Test Automation",
-        "Git and GitHub"
-    };
-
-    String goal = "Build technology that creates impact";
-
-    boolean keepLearning = true;
-}
-```
-
----
 
 <!-- ================= TECH STACK ================= -->
 
