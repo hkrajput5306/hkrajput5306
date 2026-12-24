@@ -1,345 +1,381 @@
-<!-- ═══════════════ HERO SECTION ═══════════════ -->
 
-<p align="left">
+<!-- ══════════════════════════════════════════════════════ -->
+<!--                   HEMANT KUMAR                        -->
+<!--                 DEVELOPER PORTFOLIO                   -->
+<!-- ══════════════════════════════════════════════════════ -->
+
+<!-- ==================== HERO SECTION ==================== -->
+
+<p>
   <samp>HEMANT / DEVELOPER PORTFOLIO</samp>
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/●_Open_to_Opportunities-132B38?style=flat-square"/>
+  <img src="https://img.shields.io/badge/India-161F29?style=flat-square"/>
+</p>
+
+<img width="100%" alt="Hemant Kumar — Software Developer" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:11212E,100:132B38&height=150&text=Hemant%20Kumar.&fontSize=52&fontColor=E6EDF3&fontAlign=30&fontAlignY=35&desc=Software%20Developer%20%26%20AI%20Enthusiast&descSize=17&descAlign=30&descAlignY=72"/>
+
 <p align="left">
-  <img src="https://img.shields.io/badge/●_Open_to_Opportunities-0D1117?style=flat-square&color=132B38&labelColor=0D1117"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1500&color=38BDF8&center=false&vCenter=true&width=800&height=30&lines=Engineering+Intelligent+Digital+Experiences.;Building+at+the+Intersection+of+Software+%26+AI.;Transforming+Complexity+Into+Simplicity."/>
 </p>
 
-<!-- MINIMAL HERO BANNER -->
-
-<p align="center">
-  <img width="100%" alt="Hemant Kumar — Software Developer" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,55:11212E,100:132B38&height=155&text=Hemant%20Kumar.&fontSize=52&fontColor=E6EDF3&fontAlign=50&fontAlignY=38&desc=Software%20Developer%20%26%20AI%20Enthusiast&descSize=17&descAlignY=72&animation=fadeIn"/>
-</p>
-
-<!-- DYNAMIC PROFESSIONAL IDENTITY -->
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=750&height=35&lines=Engineering+Intelligent+Digital+Experiences.;Building+at+the+Intersection+of+Software+%26+AI.;Transforming+Complex+Problems+Into+Simple+Solutions."/>
-</p>
-
-<!-- PROFESSIONAL DOMAINS -->
-
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Full_Stack_Development-132B38?style=flat-square&logo=react&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/Java_%26_Spring_Boot-132B38?style=flat-square&logo=springboot&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-132B38?style=flat-square&logo=tensorflow&logoColor=38BDF8"/>
+  <img src="https://img.shields.io/badge/Java_%26_Spring_Boot-132B38?style=flat-square&logo=springboot&logoColor=6DB33F"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-132B38?style=flat-square&logo=tensorflow&logoColor=FF6F00"/>
+  <img src="https://img.shields.io/badge/Software_Quality-132B38?style=flat-square&logo=selenium&logoColor=43B02A"/>
 </p>
 
-<!-- QUICK NAVIGATION -->
+<!-- ==================== NAVIGATION ==================== -->
 
-<h4 align="center">
-  <a href="#-technology-arsenal">Tech Stack</a>
+<p>
+  <a href="#about-me"><b>About</b></a>
   &nbsp; · &nbsp;
-  <a href="#featured-projects-">Projects</a>
+  <a href="#technology-arsenal"><b>Tech Stack</b></a>
   &nbsp; · &nbsp;
-  <a href="#-github-analytics">Analytics</a>
+  <a href="#featured-projects-"><b>Projects</b></a>
   &nbsp; · &nbsp;
-  <a href="#lets-connect-">Connect</a>
-</h4>
-
-<!-- MINIMAL PROFILE METRICS -->
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hkrajput5306&label=Visitors&color=132B38&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/hkrajput5306?label=Followers&style=flat-square&color=132B38&labelColor=0D1117"/>
-  <img src="https://img.shields.io/github/stars/hkrajput5306?label=Stars&style=flat-square&color=132B38&labelColor=0D1117"/>
+  <a href="#-github-analytics"><b>Analytics</b></a>
+  &nbsp; · &nbsp;
+  <a href="#lets-connect-"><b>Connect</b></a>
 </p>
 
-<!-- GRADIENT DIVIDER -->
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=hkrajput5306&label=Profile+Views&color=132B38&style=flat-square"/>
+  <img src="https://img.shields.io/github/followers/hkrajput5306?label=Followers&style=flat-square&color=132B38&labelColor=161F29"/>
+  <img src="https://img.shields.io/github/stars/hkrajput5306?label=Stars&style=flat-square&color=132B38&labelColor=161F29"/>
 </p>
 
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
-<h2>Beyond the Code ✦</h2>
+<!-- ==================== ABOUT ME ==================== -->
 
-<sub>THE PERSON BEHIND THE PROJECTS</sub>
+## About Me
 
-<br/>
+<sub>01 / THE PERSON BEHIND THE PROJECTS</sub>
 
 I'm **Hemant Kumar**, a software developer passionate about building at the intersection of **software engineering and artificial intelligence**.
 
-My interests span full-stack development, intelligent systems, backend engineering and software quality. I enjoy transforming complex problems into practical, efficient and meaningful digital solutions.
+I enjoy developing intelligent applications, exploring modern technologies and transforming complex problems into practical, reliable digital solutions.
 
-<!-- ENGINEERING DOMAINS -->
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**Full Stack Engineering**
+
+<sub>Modern web applications, responsive interfaces and component-based development.</sub>
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" height="32"/>
+
+</td>
+<td width="50%" valign="top">
+
+**Backend Engineering**
+
+<sub>Java development, REST APIs, application architecture and database integration.</sub>
+
+<img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark" height="32"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+**Artificial Intelligence**
+
+<sub>Machine learning, deep learning, computer vision and intelligent systems.</sub>
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="32"/>
+
+</td>
+<td width="50%" valign="top">
+
+**Quality Engineering**
+
+<sub>Software testing, browser automation and reliable application development.</sub>
+
+<img src="https://skillicons.dev/icons?i=selenium,maven&theme=dark" height="32"/>
+
+</td>
+</tr>
+</table>
 
 <p>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:132B38&height=62&text=01%20%2F%20Software%20Engineering&fontSize=22&fontColor=38BDF8&fontAlignY=32&desc=Full%20Stack%20Development%20%C2%B7%20Modern%20Web%20Applications&descSize=12&descAlignY=74"/>
+  <samp>PROBLEM SOLVER &nbsp;✦&nbsp; CONTINUOUS LEARNER &nbsp;✦&nbsp; TECHNOLOGY ENTHUSIAST</samp>
 </p>
 
-<p>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:132B38&height=62&text=02%20%2F%20Artificial%20Intelligence&fontSize=22&fontColor=38BDF8&fontAlignY=32&desc=Machine%20Learning%20%C2%B7%20Deep%20Learning%20%C2%B7%20Intelligent%20Systems&descSize=12&descAlignY=74"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
-<p>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:132B38&height=62&text=03%20%2F%20Backend%20Engineering&fontSize=22&fontColor=38BDF8&fontAlignY=32&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20REST%20APIs%20%C2%B7%20Databases&descSize=12&descAlignY=74"/>
-</p>
+<!-- ==================== TECHNOLOGY ARSENAL ==================== -->
 
-<p>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:132B38&height=62&text=04%20%2F%20Quality%20Engineering&fontSize=22&fontColor=38BDF8&fontAlignY=32&desc=Selenium%20%C2%B7%20Cucumber%20%C2%B7%20TestNG%20%C2%B7%20Test%20Automation&descSize=12&descAlignY=74"/>
-</p>
+## Technology Arsenal
 
-<!-- PERSONAL ATTRIBUTES -->
+<sub>02 / LANGUAGES · FRAMEWORKS · TOOLS · INTELLIGENT SYSTEMS</sub>
 
-<p align="center">
-  <samp>
-    PROBLEM SOLVER &nbsp;✦&nbsp;
-    CONTINUOUS LEARNER &nbsp;✦&nbsp;
-    TECHNOLOGY ENTHUSIAST
-  </samp>
-</p>
+<table width="100%">
 
-<p align="center">
-  <i>Driven by curiosity. Defined by consistency.</i>
-</p>
+<!-- ROW 01 -->
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
-</p>
-
-
-
-
-
-<!-- ═══════════════ TECHNOLOGY ARSENAL ═══════════════ -->
-
-<h2 align="center">Technology Arsenal ✦</h2>
-
-<p align="center">
-  <sub>LANGUAGES · FRAMEWORKS · INTELLIGENT SYSTEMS · ENGINEERING TOOLS</sub>
-</p>
-
-<p align="center">
-  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
-</p>
-
-<div align="center">
-
-<!-- PROGRAMMING LANGUAGES -->
+<tr>
+<td width="50%" valign="top">
 
 <h3>Programming Languages</h3>
 
-<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="45"/>
+<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="42"/>
 
 <p>
   <sub>Java · Python · JavaScript</sub>
 </p>
 
-<!-- FRONTEND ENGINEERING -->
+<img src="https://img.shields.io/badge/OOP-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/DSA-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/Problem_Solving-161F29?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
 
 <h3>Frontend Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" height="45"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" height="42"/>
 
 <p>
   <sub>HTML5 · CSS3 · React · Vite</sub>
 </p>
 
-<!-- BACKEND ENGINEERING -->
+<img src="https://img.shields.io/badge/Responsive_UI-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/DOM-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/Components-161F29?style=flat-square"/>
+
+</td>
+</tr>
+
+<!-- ROW 02 -->
+
+<tr>
+<td width="50%" valign="top">
 
 <h3>Backend Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="45"/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="42"/>
 
 <p>
   <sub>Spring Boot · Node.js · Express.js</sub>
 </p>
 
-<p>
-  <sub>REST APIs &nbsp;·&nbsp; MVC Architecture &nbsp;·&nbsp; Dependency Injection</sub>
-</p>
+<img src="https://img.shields.io/badge/REST_APIs-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/MVC-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/Dependency_Injection-161F29?style=flat-square"/>
 
-<!-- DATABASE & PERSISTENCE -->
+</td>
+<td width="50%" valign="top">
 
 <h3>Database &amp; Persistence</h3>
 
-<img src="https://skillicons.dev/icons?i=mysql,hibernate&theme=dark" height="45"/>
+<img src="https://skillicons.dev/icons?i=mysql,hibernate&theme=dark" height="42"/>
 
 <p>
   <sub>MySQL · Hibernate · H2 Database</sub>
 </p>
 
+<img src="https://img.shields.io/badge/SQL-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/JDBC-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/Spring_Data_JPA-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/ORM-161F29?style=flat-square"/>
+
+</td>
+</tr>
+
+<!-- ROW 03 -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>Artificial Intelligence &amp; ML</h3>
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" height="42"/>
+
 <p>
-  <sub>SQL &nbsp;·&nbsp; JDBC &nbsp;·&nbsp; Spring Data JPA &nbsp;·&nbsp; ORM</sub>
+  <sub>TensorFlow · Scikit-learn</sub>
 </p>
 
-<!-- ARTIFICIAL INTELLIGENCE -->
+<img src="https://img.shields.io/badge/Keras-161F29?style=flat-square&logo=keras&logoColor=D00000"/>
+<img src="https://img.shields.io/badge/NumPy-161F29?style=flat-square&logo=numpy&logoColor=4DABCF"/>
+<img src="https://img.shields.io/badge/Matplotlib-161F29?style=flat-square"/>
 
-<h3>Artificial Intelligence &amp; Machine Learning</h3>
+</td>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" height="45"/>
-
-<p>
-  <img src="https://img.shields.io/badge/Keras-00000000?style=flat-square&logo=keras&logoColor=D00000"/>
-  <img src="https://img.shields.io/badge/NumPy-00000000?style=flat-square&logo=numpy&logoColor=4DABCF"/>
-  <img src="https://img.shields.io/badge/Matplotlib-00000000?style=flat-square"/>
-</p>
+<h3>Deep Learning &amp; Vision</h3>
 
 <p>
-  <sub>Data Processing &nbsp;·&nbsp; Model Training &nbsp;·&nbsp; Model Evaluation</sub>
-</p>
-
-<!-- DEEP LEARNING -->
-
-<h3>Deep Learning &amp; Computer Vision</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/CNN-132B38?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LSTM-132B38?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ResNet-132B38?style=flat-square"/>
-  <img src="https://img.shields.io/badge/YOLO-132B38?style=flat-square&logo=ultralytics&logoColor=38BDF8"/>
-</p>
-
-<p>
-  <sub>Neural Networks &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; Transfer Learning</sub>
-</p>
-
-<!-- SOFTWARE TESTING -->
-
-<h3>Software Testing &amp; Automation</h3>
-
-<img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="45"/>
-
-<p>
-  <img src="https://img.shields.io/badge/Cucumber-00000000?style=flat-square&logo=cucumber&logoColor=23D96C"/>
-  <img src="https://img.shields.io/badge/TestNG-00000000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/JUnit-00000000?style=flat-square&logo=junit5&logoColor=25A162"/>
+  <img src="https://img.shields.io/badge/CNN-132B38?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LSTM-132B38?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ResNet-132B38?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/YOLO-132B38?style=for-the-badge"/>
 </p>
 
 <p>
-  <sub>BDD &nbsp;·&nbsp; Page Object Model &nbsp;·&nbsp; Browser Automation</sub>
+  <sub>Neural Networks · Intelligent Systems</sub>
 </p>
 
-<!-- VERSION CONTROL -->
+<img src="https://img.shields.io/badge/Computer_Vision-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/Transfer_Learning-161F29?style=flat-square"/>
 
-<h3>Version Control &amp; Build Tools</h3>
+</td>
+</tr>
 
-<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" height="45"/>
+<!-- ROW 04 -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>Testing &amp; Automation</h3>
+
+<img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="42"/>
+
+<p>
+  <img src="https://img.shields.io/badge/Cucumber-161F29?style=flat-square&logo=cucumber&logoColor=23D96C"/>
+  <img src="https://img.shields.io/badge/TestNG-161F29?style=flat-square"/>
+  <img src="https://img.shields.io/badge/JUnit-161F29?style=flat-square&logo=junit5&logoColor=25A162"/>
+</p>
+
+<sub>BDD · Page Object Model · Browser Automation</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Version Control &amp; Build</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" height="42"/>
 
 <p>
   <sub>Git · GitHub · Apache Maven</sub>
 </p>
 
-<!-- DEVELOPMENT ENVIRONMENT -->
+<img src="https://img.shields.io/badge/Branching-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/Merging-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pull_Requests-161F29?style=flat-square"/>
+
+</td>
+</tr>
+
+<!-- ROW 05 -->
+
+<tr>
+<td width="50%" valign="top">
 
 <h3>Development Environment</h3>
 
-<img src="https://skillicons.dev/icons?i=idea,vscode,pycharm,apple&theme=dark" height="45"/>
+<img src="https://skillicons.dev/icons?i=idea,vscode,pycharm,apple&theme=dark" height="42"/>
 
 <p>
   <sub>IntelliJ IDEA · VS Code · PyCharm · macOS</sub>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Google_Colab-00000000?style=flat-square&logo=googlecolab&logoColor=F9AB00"/>
-  <img src="https://img.shields.io/badge/Jupyter-00000000?style=flat-square&logo=jupyter&logoColor=F37626"/>
-</p>
+<img src="https://img.shields.io/badge/Google_Colab-161F29?style=flat-square&logo=googlecolab&logoColor=F9AB00"/>
+<img src="https://img.shields.io/badge/Jupyter-161F29?style=flat-square&logo=jupyter&logoColor=F37626"/>
 
-<!-- AI-ASSISTED DEVELOPMENT -->
+</td>
+<td width="50%" valign="top">
 
 <h3>AI-Assisted Engineering</h3>
 
 <p>
-  <img src="https://img.shields.io/badge/ChatGPT-132B38?style=flat-square"/>
-  <img src="https://img.shields.io/badge/OpenAI_Codex-132B38?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Groq-132B38?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ChatGPT-132B38?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Codex-132B38?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Groq-132B38?style=for-the-badge"/>
 </p>
 
 <p>
-  <sub>Model Context Protocol &nbsp;·&nbsp; LLM APIs &nbsp;·&nbsp; AI Integration</sub>
+  <sub>AI-Assisted Development · Intelligent Integration</sub>
 </p>
 
-<!-- SECTION CLOSING -->
+<img src="https://img.shields.io/badge/MCP-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM_APIs-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_Integration-161F29?style=flat-square"/>
+
+</td>
+</tr>
+
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+
+<!-- ==================== ENGINEERING FOUNDATIONS ==================== -->
+
+## Engineering Foundations
+
+<sub>03 / FUNDAMENTALS · ARCHITECTURE · ALGORITHMIC THINKING</sub>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>Core Engineering Concepts</h3>
 
 <p>
-  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+  <img src="https://img.shields.io/badge/Object_Oriented_Programming-161F29?style=flat-square&logo=openjdk&logoColor=38BDF8"/>
+  <img src="https://img.shields.io/badge/DBMS-161F29?style=flat-square&logo=mysql&logoColor=38BDF8"/>
+  <img src="https://img.shields.io/badge/Data_Structures-161F29?style=flat-square"/>
 </p>
 
 <p>
-  <samp>Learn. Engineer. Innovate.</samp>
+  <img src="https://img.shields.io/badge/Software_Engineering-161F29?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Design_Patterns-161F29?style=flat-square"/>
+  <img src="https://img.shields.io/badge/RESTful_Architecture-161F29?style=flat-square"/>
 </p>
 
-</div>
-
----
-
-
-
-<!-- ═══════════════ CORE ENGINEERING CONCEPTS ═══════════════ -->
-
-<h2 align="center">Core Engineering Concepts ✦</h2>
-
-<p align="center">
-  <sub>STRONG FOUNDATIONS · PRACTICAL KNOWLEDGE · ENGINEERING THINKING</sub>
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-161F29?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-161F29?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Test_Automation-161F29?style=flat-square"/>
 </p>
 
-<div align="center">
+<sub>Strong foundations. Practical implementation.</sub>
 
-<h4>Computer Science Fundamentals</h4>
+</td>
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/Object_Oriented_Programming-00000000?style=flat-square&logo=openjdk&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-00000000?style=flat-square&logo=leetcode&logoColor=FFA116"/>
-<img src="https://img.shields.io/badge/DBMS-00000000?style=flat-square&logo=mysql&logoColor=38BDF8"/>
+<h3>Problem Solving</h3>
 
-<h4>Software Architecture &amp; Engineering</h4>
-
-<img src="https://img.shields.io/badge/RESTful_Architecture-132B38?style=flat-square"/>
-<img src="https://img.shields.io/badge/Software_Engineering-132B38?style=flat-square"/>
-<img src="https://img.shields.io/badge/Design_Patterns-132B38?style=flat-square"/>
-
-<h4>Intelligence &amp; Quality</h4>
-
-<img src="https://img.shields.io/badge/Machine_Learning-00000000?style=flat-square&logo=tensorflow&logoColor=FF6F00"/>
-<img src="https://img.shields.io/badge/Deep_Learning-00000000?style=flat-square&logo=keras&logoColor=D00000"/>
-<img src="https://img.shields.io/badge/Test_Automation-00000000?style=flat-square&logo=selenium&logoColor=43B02A"/>
-
-</div>
-
-<!-- ═══════════════ PROBLEM SOLVING ═══════════════ -->
-
-<h2 align="center">Problem Solving ✦</h2>
-
-<p align="center">
-  <sub>THINK LOGICALLY · SOLVE EFFICIENTLY · OPTIMIZE CONTINUOUSLY</sub>
-</p>
-
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/LeetCode-132B38?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-  &nbsp;
   <img src="https://img.shields.io/badge/HackerRank-132B38?style=for-the-badge&logo=hackerrank&logoColor=00EA64"/>
 </p>
 
-<h4 align="center">Data Structures &amp; Algorithmic Techniques</h4>
-
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Arrays-161F29?style=flat-square"/>
   <img src="https://img.shields.io/badge/Strings-161F29?style=flat-square"/>
   <img src="https://img.shields.io/badge/Hashing-161F29?style=flat-square"/>
   <img src="https://img.shields.io/badge/Collections-161F29?style=flat-square"/>
 </p>
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Recursion-161F29?style=flat-square"/>
   <img src="https://img.shields.io/badge/Sliding_Window-161F29?style=flat-square"/>
   <img src="https://img.shields.io/badge/Two_Pointers-161F29?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Time_%26_Space_Complexity-161F29?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Complexity_Analysis-161F29?style=flat-square"/>
 </p>
+
+<sub>Think logically. Solve efficiently. Optimize continuously.</sub>
+
+</td>
+</tr>
+</table>
+
+<!-- ==================== SECTION CLOSING ==================== -->
 
 <p align="center">
-  <sub><i>Understanding the problem is the first step toward an elegant solution.</i></sub>
+  <samp>ENGINEER WITH PURPOSE &nbsp;✦&nbsp; BUILD WITH PRECISION</samp>
 </p>
 
-<!-- ═══════════════ SECTION DIVIDER ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
-<p align="center">
-  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
-</p>
-
+<!-- ==================== FEATURED PROJECTS NEXT ==================== -->
 
 
 <!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
