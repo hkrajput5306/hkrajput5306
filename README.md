@@ -757,150 +757,343 @@ Ensuring application reliability through structured testing and browser automati
 
 
 
-<!-- ═══════════════ DEVELOPMENT PHILOSOPHY ═══════════════ -->
 
-<h2 align="center">Development Philosophy ✦</h2>
+<!-- ═══════════════════════════════════════════════════ -->
+<!--               DEVELOPMENT PHILOSOPHY               -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+## Development Philosophy
+
+<sub>ENGINEER WITH PURPOSE &nbsp;·&nbsp; BUILD WITH PRECISION</sub>
+
+<table width="100%">
+<tr>
+
+<td width="16.66%" align="center" valign="middle">
+
+<img width="150" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<sub>01</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/THINK-132B38?style=for-the-badge&logo=googlegemini&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<b>Understand</b>
+
+<br/>
+
+<sub>Analyze problems</sub>
+
+<br/>
+
+</td>
+
+<td width="16.66%" align="center" valign="middle">
+
+<img width="150" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<sub>02</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/DESIGN-132B38?style=for-the-badge&logo=figma&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<b>Architect</b>
+
+<br/>
+
+<sub>Plan solutions</sub>
+
+<br/>
+
+</td>
+
+<td width="16.66%" align="center" valign="middle">
+
+<img width="150" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<sub>03</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/DEVELOP-132B38?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<b>Implement</b>
+
+<br/>
+
+<sub>Write clean code</sub>
+
+<br/>
+
+</td>
+
+<td width="16.66%" align="center" valign="middle">
+
+<img width="150" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<sub>04</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/TEST-132B38?style=for-the-badge&logo=selenium&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<b>Validate</b>
+
+<br/>
+
+<sub>Ensure quality</sub>
+
+<br/>
+
+</td>
+
+<td width="16.66%" align="center" valign="middle">
+
+<img width="150" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<sub>05</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/IMPROVE-132B38?style=for-the-badge&logo=git&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<b>Optimize</b>
+
+<br/>
+
+<sub>Refine solutions</sub>
+
+<br/>
+
+</td>
+
+<td width="16.66%" align="center" valign="middle">
+
+<img width="150" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<sub>06</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/REPEAT-132B38?style=for-the-badge&logo=githubactions&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<b>Evolve</b>
+
+<br/>
+
+<sub>Keep learning</sub>
+
+<br/>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <sub>ENGINEER WITH PURPOSE · BUILD WITH PRECISION</sub>
+  <img width="100%" alt="Learn. Build. Evolve." src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:132B38,100:0D1117&height=85&text=Learn.%20Build.%20Evolve.&fontSize=32&fontColor=38BDF8&fontAlignY=36&desc=Clean%20Code%20%C2%B7%20Intelligent%20Solutions%20%C2%B7%20Continuous%20Improvement&descSize=16&descAlignY=76"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/01_THINK-132B38?style=for-the-badge&logo=googlegemini&logoColor=38BDF8"/>
-  &nbsp;→&nbsp;
-  <img src="https://img.shields.io/badge/02_DESIGN-132B38?style=for-the-badge&logo=figma&logoColor=38BDF8"/>
-  &nbsp;→&nbsp;
-  <img src="https://img.shields.io/badge/03_DEVELOP-132B38?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8"/>
+  <i>Progress is a process, not a destination.</i>
 </p>
 
+<!-- ═══════════════════════════════════════════════════ -->
+<!--                   CONNECT WITH ME                  -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+## Let's Connect
+
+<sub>CONNECT &nbsp;·&nbsp; COLLABORATE &nbsp;·&nbsp; CREATE</sub>
+
+Open to professional opportunities, exciting collaborations and meaningful conversations about technology.
+
+<table width="100%">
+<tr>
+
+<td width="33.33%" align="center" valign="middle">
+
+<img width="300" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=2"/>
+
+<br/>
+
+<a href="https://github.com/hkrajput5306">
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="42" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<b>GitHub</b>
+
+<br/>
+
+<sub>Explore my repositories</sub>
+
+<br/><br/>
+
+<a href="https://github.com/hkrajput5306">
+  <img src="https://img.shields.io/badge/View_Profile-132B38?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+
+<br/><br/>
+
+</td>
+
+<td width="33.33%" align="center" valign="middle">
+
+<img width="300" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=2"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="42" alt="LinkedIn"/>
+</a>
+
+<br/><br/>
+
+<b>LinkedIn</b>
+
+<br/>
+
+<sub>Connect professionally</sub>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <img src="https://img.shields.io/badge/Connect-132B38?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+</a>
+
+<br/><br/>
+
+</td>
+
+<td width="33.33%" align="center" valign="middle">
+
+<img width="300" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=2"/>
+
+<br/>
+
+<a href="https://github.com/hkrajput5306/My-Portfolio">
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="42" alt="Portfolio"/>
+</a>
+
+<br/><br/>
+
+<b>Portfolio</b>
+
+<br/>
+
+<sub>Discover my projects</sub>
+
+<br/><br/>
+
+<a href="https://github.com/hkrajput5306/My-Portfolio">
+  <img src="https://img.shields.io/badge/Explore_Work-132B38?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"/>
+</a>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
 <p align="center">
-  ↓
+  <b>Great things begin with a conversation.</b>
 </p>
 
+<!-- ═══════════════════════════════════════════════════ -->
+<!--                  DEVELOPER MINDSET                  -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+## The Developer Mindset
+
+<sub>CURIOSITY &nbsp;·&nbsp; CREATIVITY &nbsp;·&nbsp; CONSISTENCY</sub>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/06_REPEAT-132B38?style=for-the-badge&logo=githubactions&logoColor=38BDF8"/>
-  &nbsp;←&nbsp;
-  <img src="https://img.shields.io/badge/05_IMPROVE-132B38?style=for-the-badge&logo=git&logoColor=38BDF8"/>
-  &nbsp;←&nbsp;
-  <img src="https://img.shields.io/badge/04_TEST-132B38?style=for-the-badge&logo=selenium&logoColor=38BDF8"/>
+  <img width="100%" alt="Code with Purpose. Build with Vision. Evolve Without Limits." src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:132B38,100:0D1117&height=115&text=Code%20with%20Purpose.%20Build%20with%20Vision.&fontSize=32&fontColor=E6EDF3&fontAlignY=35&desc=Evolve%20Without%20Limits.&descSize=20&descAlignY=73"/>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:132B38,100:0D1117&height=80&text=Learn.%20Build.%20Evolve.&fontSize=26&fontColor=38BDF8&fontAlignY=35&desc=Clean%20Code%20%C2%B7%20Intelligent%20Solutions%20%C2%B7%20Continuous%20Improvement&descSize=12&descAlignY=72"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=650&height=25&lines=Think+before+you+code.;Design+with+scalability+in+mind.;Build+solutions%2C+not+just+features.;Test+with+precision.;Improve+with+every+iteration."/>
-</p>
-
-<p align="center">
-  <sub><i>Progress is a process, not a destination.</i></sub>
-</p>
-
----
-
-
-<!-- ═══════════════ CONNECT WITH ME ═══════════════ -->
-
-<h2 align="center">Let's Connect ✦</h2>
-
-<p align="center">
-  <sub>CONNECT · COLLABORATE · CREATE</sub>
-</p>
-
-<p align="center">
-  Open to professional opportunities, exciting collaborations<br/>
-  and meaningful conversations about technology.
-</p>
-
-<p align="center">
-
-  <a href="https://github.com/hkrajput5306">
-    <img src="https://img.shields.io/badge/GitHub-132B38?style=for-the-badge&logo=github&logoColor=FFFFFF" height="32" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-132B38?style=for-the-badge&logo=linkedin&logoColor=38BDF8" height="32" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/hkrajput5306/My-Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-132B38?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" height="32" alt="Portfolio"/>
-  </a>
-
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=30&lines=Let's+Build+Something+Amazing+Together.;Open+to+New+Opportunities.;Great+Things+Begin+With+a+Conversation."/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
-</p>
-
----
-
-
-
-<!-- ═══════════════ DEVELOPER MINDSET ═══════════════ -->
-
-<h2 align="center">The Developer Mindset ✦</h2>
-
-<p align="center">
-  <sub>CURIOSITY · CREATIVITY · CONSISTENCY</sub>
-</p>
-
-<!-- PERSONAL PHILOSOPHY -->
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:132B38,100:0D1117&height=100&text=Code%20with%20Purpose.%20Build%20with%20Vision.&fontSize=24&fontColor=E6EDF3&fontAlignY=35&desc=Evolve%20Without%20Limits.&descSize=17&descAlignY=70"/>
-</p>
-
-<p align="center">
+<p align="right">
   <sub>— HEMANT KUMAR</sub>
 </p>
 
-<!-- ENGINEERING PRINCIPLES -->
+<table width="100%">
+<tr>
+
+<td width="25%" align="center">
+
+<img width="225" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<b>IMAGINE</b>
+
+<br/>
+
+<sub>Think beyond boundaries</sub>
+
+</td>
+
+<td width="25%" align="center">
+
+<img width="225" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<b>ENGINEER</b>
+
+<br/>
+
+<sub>Build with precision</sub>
+
+</td>
+
+<td width="25%" align="center">
+
+<img width="225" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<b>INNOVATE</b>
+
+<br/>
+
+<sub>Create meaningful impact</sub>
+
+</td>
+
+<td width="25%" align="center">
+
+<img width="225" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
+
+<b>EVOLVE</b>
+
+<br/>
+
+<sub>Improve continuously</sub>
+
+</td>
+
+</tr>
+</table>
 
 <p align="center">
-  <samp>
-    IMAGINE &nbsp;✦&nbsp;
-    ENGINEER &nbsp;✦&nbsp;
-    INNOVATE &nbsp;✦&nbsp;
-    EVOLVE
-  </samp>
+  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=900&height=40&lines=Always+a+Student.+Always+a+Builder.;Write+Code+That+Creates+Impact.;Turn+Complexity+Into+Simplicity.;Stay+Curious.+Keep+Building."/>
 </p>
 
-<!-- SUBTLE GRADIENT DIVIDER -->
+<!-- ═══════════════════════════════════════════════════ -->
+<!--                   SIGNATURE FOOTER                  -->
+<!-- ═══════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
-</p>
-
-<!-- ANIMATED DEVELOPER PRINCIPLES -->
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=700&height=35&lines=Always+a+Student.+Always+a+Builder.;Write+Code+That+Creates+Impact.;Turn+Complexity+Into+Simplicity.;Stay+Curious.+Keep+Building.;Better+Than+Yesterday."/>
-</p>
-
-<!-- CLOSING MESSAGE -->
-
-<h3 align="center">
-  Building today. Innovating tomorrow.
-</h3>
-
-<p align="center">
-  <i>Thank you for being part of my development journey.</i>
-</p>
-
-<p align="center">
-  <sub>DESIGNED WITH PURPOSE · BUILT WITH PASSION</sub>
-</p>
-
-
-<!-- ═══════════════ SIGNATURE FOOTER ═══════════════ -->
-
-<p align="center">
-  <img width="80%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 </p>
 
 <p align="center">
@@ -910,20 +1103,22 @@ Ensuring application reliability through structured testing and browser automati
 <h2 align="center">Hemant Kumar</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=600&height=30&lines=Developer.+Learner.+Innovator.;Code+with+Purpose.;Create+with+Passion.;Inspire+Through+Technology."/>
+  Developer &nbsp;·&nbsp; Learner &nbsp;·&nbsp; Innovator
+</p>
+
+<p align="center">
+  <i>Building today. Innovating tomorrow.</i>
 </p>
 
 <p align="center">
   <a href="https://github.com/hkrajput5306">
-    <img src="https://img.shields.io/badge/Made_with_Passion-132B38?style=flat-square&logo=github&logoColor=38BDF8"/>
+    <img src="https://img.shields.io/badge/Designed_with_Purpose-132B38?style=flat-square&logo=github&logoColor=38BDF8"/>
   </a>
+  <img src="https://img.shields.io/badge/Built_with_Passion-132B38?style=flat-square&logoColor=38BDF8"/>
 </p>
 
-<!-- ═══════════════ GRADIENT WAVE ═══════════════ -->
-
-<p align="center">
-  <img width="100%" alt="Code, Create, Inspire" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:112D4E,65:164E63,100:0891B2&height=110&section=footer&text=CODE%20%C2%B7%20CREATE%20%C2%B7%20INSPIRE&fontSize=13&fontColor=FFFFFF&fontAlign=50&fontAlignY=75&animation=fadeIn"/>
-</p>
+<img width="100%" alt="Code, Create, Inspire" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:112D4E,65:164E63,100:0891B2&height=100&section=footer&text=CODE%20%C2%B7%20CREATE%20%C2%B7%20INSPIRE&fontSize=19&fontColor=FFFFFF&fontAlign=50&fontAlignY=75"/>
 
 <!-- ═══════════════ END OF PROFILE ═══════════════ -->
+
 
