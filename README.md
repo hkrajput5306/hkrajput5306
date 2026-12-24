@@ -56,86 +56,148 @@
 
 <sub>01 &nbsp;/&nbsp; THE DEVELOPER BEHIND THE CODE</sub>
 
-I'm **Hemant Kumar**, a software developer exploring the intersection of **Full Stack Engineering, Artificial Intelligence and Software Automation**. I enjoy turning complex problems into intelligent, efficient and reliable applications.
+I'm **Hemant Kumar**, a software developer exploring the intersection of **Full Stack Engineering, Artificial Intelligence and Software Automation**. I enjoy transforming complex problems into intelligent, efficient and reliable digital solutions.
+
+<!-- ═══════════════ ENGINEERING DOMAINS ═══════════════ -->
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 
-<sub>01 / DEVELOPMENT</sub>
+<img width="450" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=2"/>
+
+<p><sub>01 &nbsp;/&nbsp; DEVELOPMENT</sub></p>
 
 <h3>Full Stack Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" height="36" alt="React, JavaScript, HTML, CSS"/>
-
 <p>
-Building responsive, interactive and component-driven web applications.
+  <img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" height="40" alt="React, JavaScript, HTML, CSS"/>
 </p>
 
-<sub>Responsive UI · DOM · Component Architecture</sub>
+<p>
+  <b>React · JavaScript · HTML5 · CSS3</b>
+</p>
+
+<p>
+  Building responsive, interactive and component-driven web applications.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Responsive_UI-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/DOM-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Components-132B38?style=flat-square" height="23"/>
+</p>
 
 </td>
 <td width="50%" valign="top" align="left">
 
-<sub>02 / ARCHITECTURE</sub>
+<img width="450" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=2"/>
+
+<p><sub>02 &nbsp;/&nbsp; ARCHITECTURE</sub></p>
 
 <h3>Backend Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark" height="36" alt="Java, Spring Boot, MySQL"/>
-
 <p>
-Developing structured backend systems, REST APIs and database-driven applications.
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark" height="40" alt="Java, Spring Boot, MySQL"/>
 </p>
 
-<sub>REST APIs · MVC · Data Persistence</sub>
+<p>
+  <b>Java · Spring Boot · MySQL</b>
+</p>
+
+<p>
+  Developing structured backend systems, REST APIs and database-driven applications.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/REST_APIs-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/MVC-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Data_Persistence-132B38?style=flat-square" height="23"/>
+</p>
 
 </td>
 </tr>
+
+<!-- ═══════════════ SECOND ROW ═══════════════ -->
+
 <tr>
 <td width="50%" valign="top" align="left">
 
-<sub>03 / INTELLIGENCE</sub>
+<img width="450" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=2"/>
+
+<p><sub>03 &nbsp;/&nbsp; INTELLIGENCE</sub></p>
 
 <h3>Artificial Intelligence</h3>
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="36" alt="Python, TensorFlow, Scikit-learn"/>
-
 <p>
-Exploring intelligent systems through machine learning, deep learning and computer vision.
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="40" alt="Python, TensorFlow, Scikit-learn"/>
 </p>
 
-<sub>Neural Networks · Model Training · Computer Vision</sub>
+<p>
+  <b>Python · TensorFlow · Scikit-learn</b>
+</p>
+
+<p>
+  Exploring intelligent systems through machine learning, deep learning and computer vision.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Neural_Networks-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Model_Training-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Computer_Vision-132B38?style=flat-square" height="23"/>
+</p>
 
 </td>
 <td width="50%" valign="top" align="left">
 
-<sub>04 / RELIABILITY</sub>
+<img width="450" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=2"/>
+
+<p><sub>04 &nbsp;/&nbsp; RELIABILITY</sub></p>
 
 <h3>Quality Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=selenium,maven&theme=dark" height="36" alt="Selenium, Maven"/>
-<img src="https://img.shields.io/badge/Cucumber-132B38?style=flat-square&logo=cucumber&logoColor=23D96C" height="23"/>
-<img src="https://img.shields.io/badge/TestNG-132B38?style=flat-square" height="23"/>
-
 <p>
-Ensuring application reliability through structured testing and browser automation.
+  <img src="https://skillicons.dev/icons?i=selenium,maven&theme=dark" height="40" alt="Selenium, Maven"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Cucumber-132B38?style=flat-square&logo=cucumber&logoColor=23D96C" height="26"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/TestNG-132B38?style=flat-square" height="26"/>
 </p>
 
-<sub>BDD · Test Automation · Page Object Model</sub>
+<p>
+  <b>Selenium · Cucumber · TestNG · Maven</b>
+</p>
+
+<p>
+  Ensuring application reliability through structured testing and browser automation.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/BDD-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Test_Automation-132B38?style=flat-square" height="23"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Page_Object_Model-132B38?style=flat-square" height="23"/>
+</p>
 
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=55&text=Think.%20Build.%20Improve.&fontSize=25&fontColor=38BDF8&fontAlignY=50"/>
-</p>
+<!-- ═══════════════ PERSONAL PHILOSOPHY ═══════════════ -->
 
 <p align="center">
-  <sub>DRIVEN BY CURIOSITY &nbsp;·&nbsp; DEFINED BY CONSISTENCY</sub>
+  <img width="100%" alt="Think. Build. Improve."
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:132B38,100:0D1117&height=85&text=Think.%20Build.%20Improve.&fontSize=30&fontColor=38BDF8&fontAlign=50&fontAlignY=35&desc=Driven%20by%20Curiosity.%20Defined%20by%20Consistency.&descSize=14&descAlign=50&descAlignY=75"/>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
 <!-- ═══════════════ END OF ABOUT ME ═══════════════ -->
 
