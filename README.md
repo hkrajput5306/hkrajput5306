@@ -614,99 +614,209 @@ Ensuring application reliability through structured testing and browser automati
 ---
 
 
+
 <!-- ═══════════════ CURRENT FOCUS ═══════════════ -->
 
 ## Current Focus
 
-<sub>THE NEXT CHAPTER &nbsp;/&nbsp; LEARNING · BUILDING · EVOLVING</sub>
+<sub>LEARNING &nbsp;·&nbsp; BUILDING &nbsp;·&nbsp; EVOLVING</sub>
+
+<table width="100%" cellpadding="12" cellspacing="0">
+
+<!-- TABLE HEADER -->
+
+<tr>
+<th width="32%" align="left">
+
+<img width="290" src="https://capsule-render.vercel.app/api?type=rect&color=0:161F29,100:132B38&height=40&text=Engineering%20Domain&fontSize=17&fontColor=38BDF8&fontAlignY=50"/>
+
+</th>
+<th width="40%" align="left">
+
+<img width="360" src="https://capsule-render.vercel.app/api?type=rect&color=0:161F29,100:132B38&height=40&text=Current%20Focus&fontSize=17&fontColor=38BDF8&fontAlignY=50"/>
+
+</th>
+<th width="28%" align="center">
+
+<img width="250" src="https://capsule-render.vercel.app/api?type=rect&color=0:161F29,100:132B38&height=40&text=Technology&fontSize=17&fontColor=38BDF8&fontAlignY=50"/>
+
+</th>
+</tr>
+
+<!-- ROW 01 -->
+
+<tr>
+<td valign="middle">
 
 <br/>
 
-<!-- 01 / FULL STACK DEVELOPMENT -->
+<sub>01 / DEVELOPMENT</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=01%20%2F%20Full%20Stack%20Development&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+<b>Full Stack Development</b>
 
-<img align="right" height="36" src="https://skillicons.dev/icons?i=react,js,vite&theme=dark"/>
+<br/>
+
+</td>
+<td valign="middle">
 
 Building modern, responsive and interactive web applications.
 
-<sub>React &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Component Architecture &nbsp;·&nbsp; REST APIs</sub>
+</td>
+<td align="center" valign="middle">
 
----
+<img src="https://skillicons.dev/icons?i=react,js,vite&theme=dark" height="32"/>
 
-<!-- 02 / BACKEND ENGINEERING -->
+</td>
+</tr>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=02%20%2F%20Backend%20Engineering&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+<!-- ROW 02 -->
 
-<img align="right" height="36" src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark"/>
+<tr>
+<td valign="middle">
 
-Developing structured backend systems and database-driven applications.
+<br/>
 
-<sub>Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; REST APIs &nbsp;·&nbsp; Data Persistence</sub>
+<sub>02 / ARCHITECTURE</sub>
 
----
+<b>Backend Engineering</b>
 
-<!-- 03 / ARTIFICIAL INTELLIGENCE -->
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=03%20%2F%20Artificial%20Intelligence&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+</td>
+<td valign="middle">
 
-<img align="right" height="36" src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark"/>
+Developing REST APIs, backend systems and database integrations.
 
-Exploring intelligent models and practical applications of artificial intelligence.
+</td>
+<td align="center" valign="middle">
 
-<sub>Machine Learning &nbsp;·&nbsp; Deep Learning &nbsp;·&nbsp; Computer Vision</sub>
+<img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark" height="32"/>
 
----
+</td>
+</tr>
 
-<!-- 04 / QUALITY ENGINEERING -->
+<!-- ROW 03 -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=04%20%2F%20Quality%20Engineering&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+<tr>
+<td valign="middle">
 
-<img align="right" height="36" src="https://skillicons.dev/icons?i=selenium,maven&theme=dark"/>
+<br/>
 
-Improving application reliability through structured testing and automation.
+<sub>03 / INTELLIGENCE</sub>
 
-<sub>Selenium &nbsp;·&nbsp; Cucumber &nbsp;·&nbsp; TestNG &nbsp;·&nbsp; BDD</sub>
+<b>Artificial Intelligence</b>
 
----
+<br/>
 
-<!-- 05 / ALGORITHMIC THINKING -->
+</td>
+<td valign="middle">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=05%20%2F%20Algorithmic%20Thinking&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+Exploring machine learning, deep learning and intelligent systems.
 
-<img align="right" height="26" src="https://img.shields.io/badge/LeetCode-132B38?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+</td>
+<td align="center" valign="middle">
 
-Strengthening logical thinking and developing efficient algorithmic solutions.
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="32"/>
 
-<sub>Data Structures &nbsp;·&nbsp; Algorithms &nbsp;·&nbsp; Complexity Analysis</sub>
+</td>
+</tr>
 
----
+<!-- ROW 04 -->
 
-<!-- 06 / DEVELOPMENT WORKFLOW -->
+<tr>
+<td valign="middle">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=35&text=06%20%2F%20Development%20Workflow&fontSize=22&fontColor=38BDF8&fontAlign=25&fontAlignY=50"/>
+<br/>
 
-<img align="right" height="36" src="https://skillicons.dev/icons?i=git,github&theme=dark"/>
+<sub>04 / RELIABILITY</sub>
 
-Practicing collaborative development and effective version control.
+<b>Quality Engineering</b>
 
-<sub>Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; Branching &nbsp;·&nbsp; Merging</sub>
+<br/>
 
-<br clear="both"/>
+</td>
+<td valign="middle">
 
-<!-- SECTION CLOSING -->
+Improving software quality through structured testing and automation.
+
+</td>
+<td align="center" valign="middle">
+
+<img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="32"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Cucumber-132B38?style=flat-square&logo=cucumber&logoColor=23D96C"/>
+<img src="https://img.shields.io/badge/TestNG-132B38?style=flat-square"/>
+
+</td>
+</tr>
+
+<!-- ROW 05 -->
+
+<tr>
+<td valign="middle">
+
+<br/>
+
+<sub>05 / LOGIC</sub>
+
+<b>Problem Solving</b>
+
+<br/>
+
+</td>
+<td valign="middle">
+
+Strengthening data structures, algorithms and computational thinking.
+
+</td>
+<td align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/LeetCode-132B38?style=flat-square&logo=leetcode&logoColor=FFA116"/>
+<img src="https://img.shields.io/badge/DSA-132B38?style=flat-square"/>
+
+</td>
+</tr>
+
+<!-- ROW 06 -->
+
+<tr>
+<td valign="middle">
+
+<br/>
+
+<sub>06 / WORKFLOW</sub>
+
+<b>Version Control</b>
+
+<br/>
+
+</td>
+<td valign="middle">
+
+Practicing collaborative development, branching and version management.
+
+</td>
+<td align="center" valign="middle">
+
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="32"/>
+
+</td>
+</tr>
+
+</table>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=45&text=Always%20learning.%20Always%20building.&fontSize=23&fontColor=38BDF8&fontAlignY=50"/>
-</p>
-
-<p align="center">
-  <sub>PROGRESS THROUGH PRACTICE &nbsp;✦&nbsp; GROWTH THROUGH CONSISTENCY</sub>
+  <sub>
+    CONTINUOUS LEARNING &nbsp;✦&nbsp; MEANINGFUL PROGRESS
+  </sub>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
 <!-- ═══════════════ END OF CURRENT FOCUS ═══════════════ -->
+
 
 
 <!-- ═══════════════ DEVELOPMENT PHILOSOPHY ═══════════════ -->
