@@ -50,65 +50,96 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
-<!-- ==================== ABOUT ME ==================== -->
+
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
 
 ## About Me
 
-<sub>01 / THE PERSON BEHIND THE PROJECTS</sub>
+<sub>01 &nbsp;/&nbsp; THE DEVELOPER BEHIND THE CODE</sub>
 
-I'm **Hemant Kumar**, a software developer passionate about building at the intersection of **software engineering and artificial intelligence**.
-
-I enjoy developing intelligent applications, exploring modern technologies and transforming complex problems into practical, reliable digital solutions.
+I'm **Hemant Kumar**, a software developer exploring the intersection of **Full Stack Engineering, Artificial Intelligence and Software Automation**. I enjoy turning complex problems into intelligent, efficient and reliable applications.
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
-**Full Stack Engineering**
+<sub>01 / DEVELOPMENT</sub>
 
-<sub>Modern web applications, responsive interfaces and component-based development.</sub>
+<h3>Full Stack Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" height="32"/>
+<img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" height="36" alt="React, JavaScript, HTML, CSS"/>
+
+<p>
+Building responsive, interactive and component-driven web applications.
+</p>
+
+<sub>Responsive UI · DOM · Component Architecture</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
-**Backend Engineering**
+<sub>02 / ARCHITECTURE</sub>
 
-<sub>Java development, REST APIs, application architecture and database integration.</sub>
+<h3>Backend Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark" height="32"/>
+<img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark" height="36" alt="Java, Spring Boot, MySQL"/>
+
+<p>
+Developing structured backend systems, REST APIs and database-driven applications.
+</p>
+
+<sub>REST APIs · MVC · Data Persistence</sub>
 
 </td>
 </tr>
-
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
-**Artificial Intelligence**
+<sub>03 / INTELLIGENCE</sub>
 
-<sub>Machine learning, deep learning, computer vision and intelligent systems.</sub>
+<h3>Artificial Intelligence</h3>
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="32"/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="36" alt="Python, TensorFlow, Scikit-learn"/>
+
+<p>
+Exploring intelligent systems through machine learning, deep learning and computer vision.
+</p>
+
+<sub>Neural Networks · Model Training · Computer Vision</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
-**Quality Engineering**
+<sub>04 / RELIABILITY</sub>
 
-<sub>Software testing, browser automation and reliable application development.</sub>
+<h3>Quality Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=selenium,maven&theme=dark" height="32"/>
+<img src="https://skillicons.dev/icons?i=selenium,maven&theme=dark" height="36" alt="Selenium, Maven"/>
+<img src="https://img.shields.io/badge/Cucumber-132B38?style=flat-square&logo=cucumber&logoColor=23D96C" height="23"/>
+<img src="https://img.shields.io/badge/TestNG-132B38?style=flat-square" height="23"/>
+
+<p>
+Ensuring application reliability through structured testing and browser automation.
+</p>
+
+<sub>BDD · Test Automation · Page Object Model</sub>
 
 </td>
 </tr>
 </table>
 
-<p>
-  <samp>PROBLEM SOLVER &nbsp;✦&nbsp; CONTINUOUS LEARNER &nbsp;✦&nbsp; TECHNOLOGY ENTHUSIAST</samp>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=55&text=Think.%20Build.%20Improve.&fontSize=25&fontColor=38BDF8&fontAlignY=50"/>
+</p>
+
+<p align="center">
+  <sub>DRIVEN BY CURIOSITY &nbsp;·&nbsp; DEFINED BY CONSISTENCY</sub>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+
+<!-- ═══════════════ END OF ABOUT ME ═══════════════ -->
+
 
 <!-- ==================== TECHNOLOGY ARSENAL ==================== -->
 
