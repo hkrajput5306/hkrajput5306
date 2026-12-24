@@ -493,166 +493,94 @@ Ensuring application reliability through structured testing and browser automati
 
 <h2>Featured Projects ✦</h2>
 
-<sub>SELECTED WORK &nbsp;/&nbsp; FROM IDEAS TO IMPLEMENTATION</sub>
+<sub>SELECTED WORK · FROM IDEAS TO IMPLEMENTATION</sub>
 
-<!-- ═══════════════ PROJECT 01 ═══════════════ -->
+<!-- PROJECT 01 — EXPENSEAI -->
 
 <table width="100%">
 <tr>
-
-<td width="55%" align="left" valign="middle">
-
-<img width="495" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=3"/>
-
+<td width="55%" valign="middle" align="left">
+<img width="495" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
 <br/>
-
-<sub>01 / ARTIFICIAL INTELLIGENCE · FINTECH</sub>
-
-<h2>
-  <a href="https://github.com/hkrajput5306/ExpenseAI">ExpenseAI ↗</a>
-</h2>
-
+<sub>01 / AI &amp; FINTECH</sub>
+<h3><a href="https://github.com/hkrajput5306/ExpenseAI">ExpenseAI ↗</a></h3>
 AI-Powered Personal Finance Assistant
-
-<br/><br/>
-
 </td>
-
-<td width="45%" align="left" valign="middle">
-
-<img width="405" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=3"/>
-
+<td width="45%" valign="middle" align="left">
+<img width="405" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:132B38&height=2"/>
 <br/>
-
 <sub>TECHNOLOGY STACK</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=react,js&theme=dark" height="36" alt="React and JavaScript"/>
-
-<br/><br/>
-
+<br/>
+<img src="https://skillicons.dev/icons?i=react,js&theme=dark" height="30" alt="React and JavaScript"/>
+&nbsp;
 <img src="https://img.shields.io/badge/AI_Integration-132B38?style=flat-square"/>
 <img src="https://img.shields.io/badge/FinTech-132B38?style=flat-square"/>
-
-<br/><br/>
-
+<br/>
 <a href="https://github.com/hkrajput5306/ExpenseAI">
-  <img src="https://img.shields.io/badge/Source_Code-132B38?style=for-the-badge&logo=github&logoColor=38BDF8" height="27" alt="ExpenseAI Source Code"/>
+<img src="https://img.shields.io/badge/Source_Code-161F29?style=flat-square&logo=github&logoColor=38BDF8" height="23"/>
 </a>
-
-<br/><br/>
-
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════ PROJECT 02 ═══════════════ -->
+<!-- PROJECT 02 — RENTAL-X -->
 
 <table width="100%">
 <tr>
-
-<td width="55%" align="left" valign="middle">
-
-<img width="495" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=3"/>
-
+<td width="55%" valign="middle" align="left">
+<img width="495" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
 <br/>
-
-<sub>02 / SOFTWARE ENGINEERING · JAVA</sub>
-
-<h2>
-  <a href="https://github.com/hkrajput5306/Rental-X">Rental-X ↗</a>
-</h2>
-
+<sub>02 / SOFTWARE ENGINEERING</sub>
+<h3><a href="https://github.com/hkrajput5306/Rental-X">Rental-X ↗</a></h3>
 Java-Based Rental Management Application
-
-<br/><br/>
-
 </td>
-
-<td width="45%" align="left" valign="middle">
-
-<img width="405" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=3"/>
-
+<td width="45%" valign="middle" align="left">
+<img width="405" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:132B38&height=2"/>
 <br/>
-
 <sub>TECHNOLOGY STACK</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=java&theme=dark" height="36" alt="Java"/>
-
-<br/><br/>
-
+<br/>
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="30" alt="Java"/>
+&nbsp;
 <img src="https://img.shields.io/badge/OOP-132B38?style=flat-square"/>
 <img src="https://img.shields.io/badge/Business_Logic-132B38?style=flat-square"/>
-
-<br/><br/>
-
+<br/>
 <a href="https://github.com/hkrajput5306/Rental-X">
-  <img src="https://img.shields.io/badge/Source_Code-132B38?style=for-the-badge&logo=github&logoColor=38BDF8" height="27" alt="Rental-X Source Code"/>
+<img src="https://img.shields.io/badge/Source_Code-161F29?style=flat-square&logo=github&logoColor=38BDF8" height="23"/>
 </a>
-
-<br/><br/>
-
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════ PROJECT 03 ═══════════════ -->
+<!-- PROJECT 03 — MY PORTFOLIO -->
 
 <table width="100%">
 <tr>
-
-<td width="55%" align="left" valign="middle">
-
-<img width="495" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=3"/>
-
+<td width="55%" valign="middle" align="left">
+<img width="495" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,100:38BDF8&height=2"/>
 <br/>
-
-<sub>03 / FRONTEND ENGINEERING · WEB DEVELOPMENT</sub>
-
-<h2>
-  <a href="https://github.com/hkrajput5306/My-Portfolio">My Portfolio ↗</a>
-</h2>
-
+<sub>03 / FRONTEND ENGINEERING</sub>
+<h3><a href="https://github.com/hkrajput5306/My-Portfolio">My Portfolio ↗</a></h3>
 Personal Portfolio and Development Showcase
-
-<br/><br/>
-
 </td>
-
-<td width="45%" align="left" valign="middle">
-
-<img width="405" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:132B38,50:38BDF8,100:132B38&height=3"/>
-
+<td width="45%" valign="middle" align="left">
+<img width="405" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:132B38&height=2"/>
 <br/>
-
 <sub>TECHNOLOGY STACK</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=js&theme=dark" height="36" alt="JavaScript"/>
-
-<br/><br/>
-
+<br/>
+<img src="https://skillicons.dev/icons?i=js&theme=dark" height="30" alt="JavaScript"/>
+&nbsp;
 <img src="https://img.shields.io/badge/Frontend-132B38?style=flat-square"/>
 <img src="https://img.shields.io/badge/Web_Design-132B38?style=flat-square"/>
 <img src="https://img.shields.io/badge/UI%2FUX-132B38?style=flat-square"/>
-
-<br/><br/>
-
+<br/>
 <a href="https://github.com/hkrajput5306/My-Portfolio">
-  <img src="https://img.shields.io/badge/Source_Code-132B38?style=for-the-badge&logo=github&logoColor=38BDF8" height="27" alt="Portfolio Source Code"/>
+<img src="https://img.shields.io/badge/Source_Code-161F29?style=flat-square&logo=github&logoColor=38BDF8" height="23"/>
 </a>
-
-<br/><br/>
-
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════ EXPLORE MORE ═══════════════ -->
+<!-- EXPLORE MORE -->
 
 <h3 align="center">
   <a href="https://github.com/hkrajput5306?tab=repositories">
@@ -663,7 +591,6 @@ Personal Portfolio and Development Showcase
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
 <!-- ═══════════════ END OF FEATURED PROJECTS ═══════════════ -->
-
 
 <!-- ================= GITHUB STATS ================= -->
 
