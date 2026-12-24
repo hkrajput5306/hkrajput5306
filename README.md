@@ -141,45 +141,43 @@ Ensuring application reliability through structured testing and browser automati
 <!-- ═══════════════ END OF ABOUT ME ═══════════════ -->
 
 
-<!-- ==================== TECHNOLOGY ARSENAL ==================== -->
+
+<!-- ═══════════════ TECHNOLOGY ARSENAL ═══════════════ -->
 
 ## Technology Arsenal
 
-<sub>02 / LANGUAGES · FRAMEWORKS · TOOLS · INTELLIGENT SYSTEMS</sub>
+<sub>02 &nbsp;/&nbsp; LANGUAGES · FRAMEWORKS · TOOLS · INTELLIGENT SYSTEMS</sub>
 
 <table width="100%">
-
-<!-- ROW 01 -->
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>Programming Languages</h3>
+<img width="460" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
-<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="42"/>
+<sub>01 / CORE LANGUAGES</sub>
 
-<p>
-  <sub>Java · Python · JavaScript</sub>
-</p>
+**Programming Languages**
 
-<img src="https://img.shields.io/badge/OOP-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/DSA-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/Problem_Solving-161F29?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="38"/>
+
+Java · Python · JavaScript
+
+<sub>OOP · Data Structures · Algorithms · Problem Solving</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>Frontend Engineering</h3>
+<img width="460" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" height="42"/>
+<sub>02 / USER EXPERIENCE</sub>
 
-<p>
-  <sub>HTML5 · CSS3 · React · Vite</sub>
-</p>
+**Frontend Engineering**
 
-<img src="https://img.shields.io/badge/Responsive_UI-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/DOM-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/Components-161F29?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" height="38"/>
+
+HTML5 · CSS3 · React · Vite
+
+<sub>Responsive UI · DOM Manipulation · Components</sub>
 
 </td>
 </tr>
@@ -189,33 +187,28 @@ Ensuring application reliability through structured testing and browser automati
 <tr>
 <td width="50%" valign="top">
 
-<h3>Backend Engineering</h3>
+<sub>03 / SERVER-SIDE DEVELOPMENT</sub>
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="42"/>
+**Backend Engineering**
 
-<p>
-  <sub>Spring Boot · Node.js · Express.js</sub>
-</p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="38"/>
 
-<img src="https://img.shields.io/badge/REST_APIs-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/MVC-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/Dependency_Injection-161F29?style=flat-square"/>
+Spring Boot · Node.js · Express.js
+
+<sub>REST APIs · MVC · Dependency Injection</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>Database &amp; Persistence</h3>
+<sub>04 / DATA MANAGEMENT</sub>
 
-<img src="https://skillicons.dev/icons?i=mysql,hibernate&theme=dark" height="42"/>
+**Database &amp; Persistence**
 
-<p>
-  <sub>MySQL · Hibernate · H2 Database</sub>
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,hibernate&theme=dark" height="38"/>
 
-<img src="https://img.shields.io/badge/SQL-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/JDBC-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/Spring_Data_JPA-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/ORM-161F29?style=flat-square"/>
+MySQL · Hibernate · H2 Database
+
+<sub>SQL · JDBC · Spring Data JPA · ORM</sub>
 
 </td>
 </tr>
@@ -225,36 +218,35 @@ Ensuring application reliability through structured testing and browser automati
 <tr>
 <td width="50%" valign="top">
 
-<h3>Artificial Intelligence &amp; ML</h3>
+<sub>05 / INTELLIGENT SYSTEMS</sub>
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" height="42"/>
+**Artificial Intelligence &amp; Machine Learning**
 
-<p>
-  <sub>TensorFlow · Scikit-learn</sub>
-</p>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" height="38"/>
+
+TensorFlow · Scikit-learn
 
 <img src="https://img.shields.io/badge/Keras-161F29?style=flat-square&logo=keras&logoColor=D00000"/>
 <img src="https://img.shields.io/badge/NumPy-161F29?style=flat-square&logo=numpy&logoColor=4DABCF"/>
 <img src="https://img.shields.io/badge/Matplotlib-161F29?style=flat-square"/>
 
+<sub>Data Processing · Model Training · Evaluation</sub>
+
 </td>
 <td width="50%" valign="top">
 
-<h3>Deep Learning &amp; Vision</h3>
+<sub>06 / NEURAL ARCHITECTURES</sub>
 
-<p>
-  <img src="https://img.shields.io/badge/CNN-132B38?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LSTM-132B38?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ResNet-132B38?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/YOLO-132B38?style=for-the-badge"/>
-</p>
+**Deep Learning &amp; Computer Vision**
 
-<p>
-  <sub>Neural Networks · Intelligent Systems</sub>
-</p>
+<img src="https://img.shields.io/badge/CNN-132B38?style=for-the-badge" height="30"/>
+<img src="https://img.shields.io/badge/LSTM-132B38?style=for-the-badge" height="30"/>
+<img src="https://img.shields.io/badge/ResNet-132B38?style=for-the-badge" height="30"/>
+<img src="https://img.shields.io/badge/YOLO-132B38?style=for-the-badge" height="30"/>
 
-<img src="https://img.shields.io/badge/Computer_Vision-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/Transfer_Learning-161F29?style=flat-square"/>
+Neural Networks · Intelligent Systems
+
+<sub>Image Classification · Object Detection · Transfer Learning</sub>
 
 </td>
 </tr>
@@ -264,32 +256,30 @@ Ensuring application reliability through structured testing and browser automati
 <tr>
 <td width="50%" valign="top">
 
-<h3>Testing &amp; Automation</h3>
+<sub>07 / SOFTWARE RELIABILITY</sub>
 
-<img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="42"/>
+**Testing &amp; Automation**
 
-<p>
-  <img src="https://img.shields.io/badge/Cucumber-161F29?style=flat-square&logo=cucumber&logoColor=23D96C"/>
-  <img src="https://img.shields.io/badge/TestNG-161F29?style=flat-square"/>
-  <img src="https://img.shields.io/badge/JUnit-161F29?style=flat-square&logo=junit5&logoColor=25A162"/>
-</p>
+<img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="38"/>
+
+<img src="https://img.shields.io/badge/Cucumber-161F29?style=flat-square&logo=cucumber&logoColor=23D96C"/>
+<img src="https://img.shields.io/badge/TestNG-161F29?style=flat-square"/>
+<img src="https://img.shields.io/badge/JUnit-161F29?style=flat-square&logo=junit5&logoColor=25A162"/>
 
 <sub>BDD · Page Object Model · Browser Automation</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>Version Control &amp; Build</h3>
+<sub>08 / DEVELOPMENT WORKFLOW</sub>
 
-<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" height="42"/>
+**Version Control &amp; Build Tools**
 
-<p>
-  <sub>Git · GitHub · Apache Maven</sub>
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" height="38"/>
 
-<img src="https://img.shields.io/badge/Branching-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/Merging-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/Pull_Requests-161F29?style=flat-square"/>
+Git · GitHub · Apache Maven
+
+<sub>Branching · Merging · Pull Requests · Dependency Management</sub>
 
 </td>
 </tr>
@@ -299,13 +289,13 @@ Ensuring application reliability through structured testing and browser automati
 <tr>
 <td width="50%" valign="top">
 
-<h3>Development Environment</h3>
+<sub>09 / ENGINEERING WORKSPACE</sub>
 
-<img src="https://skillicons.dev/icons?i=idea,vscode,pycharm,apple&theme=dark" height="42"/>
+**Development Environment**
 
-<p>
-  <sub>IntelliJ IDEA · VS Code · PyCharm · macOS</sub>
-</p>
+<img src="https://skillicons.dev/icons?i=idea,vscode,pycharm,apple&theme=dark" height="38"/>
+
+IntelliJ IDEA · VS Code · PyCharm · macOS
 
 <img src="https://img.shields.io/badge/Google_Colab-161F29?style=flat-square&logo=googlecolab&logoColor=F9AB00"/>
 <img src="https://img.shields.io/badge/Jupyter-161F29?style=flat-square&logo=jupyter&logoColor=F37626"/>
@@ -313,28 +303,36 @@ Ensuring application reliability through structured testing and browser automati
 </td>
 <td width="50%" valign="top">
 
-<h3>AI-Assisted Engineering</h3>
+<sub>10 / AI-POWERED DEVELOPMENT</sub>
 
-<p>
-  <img src="https://img.shields.io/badge/ChatGPT-132B38?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Codex-132B38?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Groq-132B38?style=for-the-badge"/>
-</p>
+**AI-Assisted Engineering**
 
-<p>
-  <sub>AI-Assisted Development · Intelligent Integration</sub>
-</p>
+<img src="https://img.shields.io/badge/ChatGPT-132B38?style=for-the-badge" height="30"/>
+<img src="https://img.shields.io/badge/Codex-132B38?style=for-the-badge" height="30"/>
+<img src="https://img.shields.io/badge/Groq-132B38?style=for-the-badge" height="30"/>
 
-<img src="https://img.shields.io/badge/MCP-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM_APIs-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Integration-161F29?style=flat-square"/>
+AI-Assisted Development · Intelligent Integration
+
+<sub>Model Context Protocol · LLM APIs · AI Integration</sub>
 
 </td>
 </tr>
-
 </table>
 
+<!-- SECTION CLOSING -->
+
+<p align="center">
+  <sub>
+    ENGINEER WITH PRECISION &nbsp;·&nbsp;
+    LEARN WITH CURIOSITY &nbsp;·&nbsp;
+    BUILD WITH PURPOSE
+  </sub>
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+
+<!-- ═══════════════ END OF TECHNOLOGY ARSENAL ═══════════════ -->
+
 
 <!-- ==================== ENGINEERING FOUNDATIONS ==================== -->
 
