@@ -148,36 +148,55 @@ Ensuring application reliability through structured testing and browser automati
 
 <sub>02 &nbsp;/&nbsp; LANGUAGES · FRAMEWORKS · TOOLS · INTELLIGENT SYSTEMS</sub>
 
-<table width="100%">
+<table width="100%" cellpadding="16" cellspacing="0">
+
+<!-- ROW 01 -->
+
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
 <img width="460" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+
+<br/>
 
 <sub>01 / CORE LANGUAGES</sub>
 
-**Programming Languages**
+<h3>Programming Languages</h3>
 
-<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="42"/>
 
-Java · Python · JavaScript
+<br/><br/>
+
+<b>Java · Python · JavaScript</b>
+
+<br/>
 
 <sub>OOP · Data Structures · Algorithms · Problem Solving</sub>
 
+<br/><br/>
+
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
 <img width="460" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
+<br/>
+
 <sub>02 / USER EXPERIENCE</sub>
 
-**Frontend Engineering**
+<h3>Frontend Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" height="42"/>
 
-HTML5 · CSS3 · React · Vite
+<br/><br/>
+
+<b>HTML5 · CSS3 · React · Vite</b>
+
+<br/>
 
 <sub>Responsive UI · DOM Manipulation · Components</sub>
+
+<br/><br/>
 
 </td>
 </tr>
@@ -185,30 +204,46 @@ HTML5 · CSS3 · React · Vite
 <!-- ROW 02 -->
 
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>03 / SERVER-SIDE DEVELOPMENT</sub>
 
-**Backend Engineering**
+<h3>Backend Engineering</h3>
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="42"/>
 
-Spring Boot · Node.js · Express.js
+<br/><br/>
+
+<b>Spring Boot · Node.js · Express.js</b>
+
+<br/>
 
 <sub>REST APIs · MVC · Dependency Injection</sub>
 
+<br/><br/>
+
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>04 / DATA MANAGEMENT</sub>
 
-**Database &amp; Persistence**
+<h3>Database &amp; Persistence</h3>
 
-<img src="https://skillicons.dev/icons?i=mysql,hibernate&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=mysql,hibernate&theme=dark" height="42"/>
 
-MySQL · Hibernate · H2 Database
+<br/><br/>
+
+<b>MySQL · Hibernate · H2 Database</b>
+
+<br/>
 
 <sub>SQL · JDBC · Spring Data JPA · ORM</sub>
+
+<br/><br/>
 
 </td>
 </tr>
@@ -216,37 +251,49 @@ MySQL · Hibernate · H2 Database
 <!-- ROW 03 -->
 
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>05 / INTELLIGENT SYSTEMS</sub>
 
-**Artificial Intelligence &amp; Machine Learning**
+<h3>Artificial Intelligence &amp; ML</h3>
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" height="42"/>
 
-TensorFlow · Scikit-learn
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Keras-161F29?style=flat-square&logo=keras&logoColor=D00000"/>
-<img src="https://img.shields.io/badge/NumPy-161F29?style=flat-square&logo=numpy&logoColor=4DABCF"/>
-<img src="https://img.shields.io/badge/Matplotlib-161F29?style=flat-square"/>
+<b>TensorFlow · Scikit-learn · Keras</b>
 
-<sub>Data Processing · Model Training · Evaluation</sub>
+<br/>
+
+<sub>NumPy · Matplotlib · Model Training · Evaluation</sub>
+
+<br/><br/>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>06 / NEURAL ARCHITECTURES</sub>
 
-**Deep Learning &amp; Computer Vision**
+<h3>Deep Learning &amp; Vision</h3>
 
 <img src="https://img.shields.io/badge/CNN-132B38?style=for-the-badge" height="30"/>
 <img src="https://img.shields.io/badge/LSTM-132B38?style=for-the-badge" height="30"/>
 <img src="https://img.shields.io/badge/ResNet-132B38?style=for-the-badge" height="30"/>
 <img src="https://img.shields.io/badge/YOLO-132B38?style=for-the-badge" height="30"/>
 
-Neural Networks · Intelligent Systems
+<br/><br/>
 
-<sub>Image Classification · Object Detection · Transfer Learning</sub>
+<b>Neural Networks · Computer Vision</b>
+
+<br/>
+
+<sub>Classification · Object Detection · Transfer Learning</sub>
+
+<br/><br/>
 
 </td>
 </tr>
@@ -254,32 +301,50 @@ Neural Networks · Intelligent Systems
 <!-- ROW 04 -->
 
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>07 / SOFTWARE RELIABILITY</sub>
 
-**Testing &amp; Automation**
+<h3>Testing &amp; Automation</h3>
 
-<img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="42"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Cucumber-132B38?style=flat-square&logo=cucumber&logoColor=23D96C" height="24"/>
+<img src="https://img.shields.io/badge/TestNG-132B38?style=flat-square" height="24"/>
+<img src="https://img.shields.io/badge/JUnit-132B38?style=flat-square&logo=junit5&logoColor=25A162" height="24"/>
 
-<img src="https://img.shields.io/badge/Cucumber-161F29?style=flat-square&logo=cucumber&logoColor=23D96C"/>
-<img src="https://img.shields.io/badge/TestNG-161F29?style=flat-square"/>
-<img src="https://img.shields.io/badge/JUnit-161F29?style=flat-square&logo=junit5&logoColor=25A162"/>
+<br/><br/>
+
+<b>Selenium · Cucumber · TestNG · JUnit</b>
+
+<br/>
 
 <sub>BDD · Page Object Model · Browser Automation</sub>
 
+<br/><br/>
+
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>08 / DEVELOPMENT WORKFLOW</sub>
 
-**Version Control &amp; Build Tools**
+<h3>Version Control &amp; Build Tools</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" height="42"/>
 
-Git · GitHub · Apache Maven
+<br/><br/>
 
-<sub>Branching · Merging · Pull Requests · Dependency Management</sub>
+<b>Git · GitHub · Apache Maven</b>
+
+<br/>
+
+<sub>Branching · Merging · Pull Requests · Dependencies</sub>
+
+<br/><br/>
 
 </td>
 </tr>
@@ -287,44 +352,60 @@ Git · GitHub · Apache Maven
 <!-- ROW 05 -->
 
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>09 / ENGINEERING WORKSPACE</sub>
 
-**Development Environment**
+<h3>Development Environment</h3>
 
-<img src="https://skillicons.dev/icons?i=idea,vscode,pycharm,apple&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=idea,vscode,pycharm,apple&theme=dark" height="42"/>
 
-IntelliJ IDEA · VS Code · PyCharm · macOS
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Google_Colab-161F29?style=flat-square&logo=googlecolab&logoColor=F9AB00"/>
-<img src="https://img.shields.io/badge/Jupyter-161F29?style=flat-square&logo=jupyter&logoColor=F37626"/>
+<b>IntelliJ IDEA · VS Code · PyCharm · macOS</b>
+
+<br/>
+
+<sub>Google Colab · Jupyter Notebook</sub>
+
+<br/><br/>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
+
+<br/>
 
 <sub>10 / AI-POWERED DEVELOPMENT</sub>
 
-**AI-Assisted Engineering**
+<h3>AI-Assisted Engineering</h3>
 
 <img src="https://img.shields.io/badge/ChatGPT-132B38?style=for-the-badge" height="30"/>
 <img src="https://img.shields.io/badge/Codex-132B38?style=for-the-badge" height="30"/>
 <img src="https://img.shields.io/badge/Groq-132B38?style=for-the-badge" height="30"/>
 
-AI-Assisted Development · Intelligent Integration
+<br/><br/>
+
+<b>AI-Assisted Development · Intelligent Integration</b>
+
+<br/>
 
 <sub>Model Context Protocol · LLM APIs · AI Integration</sub>
 
+<br/><br/>
+
 </td>
 </tr>
+
 </table>
 
 <!-- SECTION CLOSING -->
 
 <p align="center">
   <sub>
-    ENGINEER WITH PRECISION &nbsp;·&nbsp;
-    LEARN WITH CURIOSITY &nbsp;·&nbsp;
+    ENGINEER WITH PRECISION &nbsp;✦&nbsp;
+    LEARN WITH CURIOSITY &nbsp;✦&nbsp;
     BUILD WITH PURPOSE
   </sub>
 </p>
@@ -332,6 +413,7 @@ AI-Assisted Development · Intelligent Integration
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
 
 <!-- ═══════════════ END OF TECHNOLOGY ARSENAL ═══════════════ -->
+
 
 
 <!-- ==================== ENGINEERING FOUNDATIONS ==================== -->
