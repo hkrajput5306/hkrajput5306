@@ -1,32 +1,32 @@
 
-<!-- ══════════════════════════════════════════════════════ -->
-<!--                   HEMANT KUMAR                        -->
-<!--                 DEVELOPER PORTFOLIO                   -->
-<!-- ══════════════════════════════════════════════════════ -->
+<!-- ═══════════════ PROFILE HERO ═══════════════ -->
 
-<!-- ==================== HERO SECTION ==================== -->
-
-<p>
-  <samp>HEMANT / DEVELOPER PORTFOLIO</samp>
+<p align="center">
+  <img width="100%" alt="Hemant Kumar | Full Stack Developer and AI Enthusiast" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:132B38,100:0D1117&height=165&text=Hemant%20Kumar&fontSize=58&fontColor=E6EDF3&fontAlign=50&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Enthusiast&descSize=18&descAlign=50&descAlignY=72"/>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/●_Open_to_Opportunities-132B38?style=flat-square"/>
-  <img src="https://img.shields.io/badge/India-161F29?style=flat-square"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,react,python,tensorflow,mysql&theme=dark" height="42" alt="Java, Spring Boot, React, Python, TensorFlow, MySQL"/>
 </p>
 
-<img width="100%" alt="Hemant Kumar — Software Developer" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:11212E,100:132B38&height=150&text=Hemant%20Kumar.&fontSize=52&fontColor=E6EDF3&fontAlign=30&fontAlignY=35&desc=Software%20Developer%20%26%20AI%20Enthusiast&descSize=17&descAlign=30&descAlignY=72"/>
-
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1500&color=38BDF8&center=false&vCenter=true&width=800&height=30&lines=Engineering+Intelligent+Digital+Experiences.;Building+at+the+Intersection+of+Software+%26+AI.;Transforming+Complexity+Into+Simplicity."/>
+<p align="center">
+  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=850&height=35&lines=Engineering+Intelligent+Digital+Experiences.;Building+Scalable+and+Reliable+Applications.;Transforming+Complexity+Into+Simplicity."/>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Full_Stack_Development-132B38?style=flat-square&logo=react&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/Java_%26_Spring_Boot-132B38?style=flat-square&logo=springboot&logoColor=6DB33F"/>
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-132B38?style=flat-square&logo=tensorflow&logoColor=FF6F00"/>
-  <img src="https://img.shields.io/badge/Software_Quality-132B38?style=flat-square&logo=selenium&logoColor=43B02A"/>
+<p align="center">
+  <sub>
+    SOFTWARE ENGINEERING &nbsp;✦&nbsp;
+    ARTIFICIAL INTELLIGENCE &nbsp;✦&nbsp;
+    AUTOMATION
+  </sub>
 </p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=2"/>
+</p>
+
+<!-- ═══════════════ END OF PROFILE HERO ═══════════════ -->
+
 
 <!-- ==================== NAVIGATION ==================== -->
 
