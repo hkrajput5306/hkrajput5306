@@ -255,203 +255,92 @@
 </p>
 
 
-<!-- ================= FEATURED PROJECTS ================= -->
+<!-- ═══════════════ SELECTED PROJECTS ═══════════════ -->
 
+<h2>Featured Projects ✦</h2>
 
-<!-- ================= FEATURED PROJECTS ================= -->
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Real-World+Applications;Innovation+Through+Technology;Explore+My+Development+Journey"/>
+<p>
+  <samp>SELECTED WORK — ENGINEERING, INTELLIGENCE & INNOVATION</samp>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00D9FF,100:0D1117&height=3"/>
-</p>
-
-<!-- ================= PROJECT 01 ================= -->
-
-<table width="100%">
+<table>
 <tr>
-<td colspan="2">
-
-<img src="https://img.shields.io/badge/PROJECT-01-00D9FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/DOMAIN-AI_%26_FINTECH-6366F1?style=for-the-badge&labelColor=0D1117"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="40%" align="center">
+<td width="42%" align="center">
 
 <a href="https://github.com/hkrajput5306/ExpenseAI">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=ExpenseAI&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/github/stars/hkrajput5306/ExpenseAI?style=flat-square&color=00D9FF&labelColor=0D1117"/>
-<img src="https://img.shields.io/github/forks/hkrajput5306/ExpenseAI?style=flat-square&color=00D9FF&labelColor=0D1117"/>
-
-</td>
-
-<td width="60%" valign="top">
-
-<h3>💰 ExpenseAI</h3>
-
-<strong>AI-Powered Personal Finance Assistant</strong>
-
-<p>
-An intelligent personal finance application designed to simplify financial management through artificial intelligence and modern web technologies.
-</p>
-
-<strong>Technology & Domain</strong>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/AI_Integration-0D1117?style=flat-square&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/FinTech-0D1117?style=flat-square"/>
-
-<br/><br/>
-
-<a href="https://github.com/hkrajput5306/ExpenseAI">
-  <img src="https://img.shields.io/badge/View_Repository-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<a href="https://github.com/hkrajput5306/ExpenseAI/issues">
-  <img src="https://img.shields.io/badge/Issues-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=ExpenseAI&theme=transparent&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8"/>
 </a>
 
 </td>
-</tr>
-</table>
+<td width="58%">
 
-<br/>
+<sub>01 / ARTIFICIAL INTELLIGENCE · FINTECH</sub>
 
-<!-- ================= PROJECT 02 ================= -->
+### [ExpenseAI ↗](https://github.com/hkrajput5306/ExpenseAI)
 
-<table width="100%">
-<tr>
-<td colspan="2">
+AI-powered personal finance assistant combining modern web development with artificial intelligence.
 
-<img src="https://img.shields.io/badge/PROJECT-02-00D9FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/DOMAIN-SOFTWARE_DEVELOPMENT-6366F1?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://skillicons.dev/icons?i=react,js&theme=dark" height="25"/>
+<img src="https://img.shields.io/badge/AI_Integration-00000000?style=flat-square&logoColor=38BDF8"/>
 
 </td>
 </tr>
 
 <tr>
-<td width="40%" align="center">
+<td width="42%" align="center">
 
 <a href="https://github.com/hkrajput5306/Rental-X">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=Rental-X&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/github/stars/hkrajput5306/Rental-X?style=flat-square&color=00D9FF&labelColor=0D1117"/>
-<img src="https://img.shields.io/github/forks/hkrajput5306/Rental-X?style=flat-square&color=00D9FF&labelColor=0D1117"/>
-
-</td>
-
-<td width="60%" valign="top">
-
-<h3>🚘 Rental-X</h3>
-
-<strong>Java-Based Rental Application</strong>
-
-<p>
-A Java-based application focused on rental management, demonstrating software development and object-oriented programming concepts.
-</p>
-
-<strong>Technology & Domain</strong>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00"/>
-<img src="https://img.shields.io/badge/OOP-0D1117?style=flat-square"/>
-<img src="https://img.shields.io/badge/Business_Logic-0D1117?style=flat-square"/>
-<img src="https://img.shields.io/badge/Rental_Management-0D1117?style=flat-square"/>
-
-<br/><br/>
-
-<a href="https://github.com/hkrajput5306/Rental-X">
-  <img src="https://img.shields.io/badge/View_Repository-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<a href="https://github.com/hkrajput5306/Rental-X/issues">
-  <img src="https://img.shields.io/badge/Issues-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=Rental-X&theme=transparent&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8"/>
 </a>
 
 </td>
-</tr>
-</table>
+<td width="58%">
 
-<br/>
+<sub>02 / SOFTWARE ENGINEERING · JAVA</sub>
 
-<!-- ================= PROJECT 03 ================= -->
+### [Rental-X ↗](https://github.com/hkrajput5306/Rental-X)
 
-<table width="100%">
-<tr>
-<td colspan="2">
+A Java-based rental management application focused on object-oriented programming and business logic.
 
-<img src="https://img.shields.io/badge/PROJECT-03-00D9FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/DOMAIN-WEB_DEVELOPMENT-6366F1?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="25"/>
+<img src="https://img.shields.io/badge/OOP-00000000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Business_Logic-00000000?style=flat-square"/>
 
 </td>
 </tr>
 
 <tr>
-<td width="40%" align="center">
+<td width="42%" align="center">
 
 <a href="https://github.com/hkrajput5306/My-Portfolio">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=My-Portfolio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=My-Portfolio&theme=transparent&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8"/>
 </a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/github/stars/hkrajput5306/My-Portfolio?style=flat-square&color=00D9FF&labelColor=0D1117"/>
-<img src="https://img.shields.io/github/forks/hkrajput5306/My-Portfolio?style=flat-square&color=00D9FF&labelColor=0D1117"/>
 
 </td>
+<td width="58%">
 
-<td width="60%" valign="top">
+<sub>03 / FRONTEND · PERSONAL BRANDING</sub>
 
-<h3>🌐 My Portfolio</h3>
+### [My Portfolio ↗](https://github.com/hkrajput5306/My-Portfolio)
 
-<strong>Personal Developer Portfolio</strong>
+A digital showcase of my projects, technical skills and professional development journey.
 
-<p>
-A personal portfolio website showcasing my technical skills, development projects and professional journey through a modern web interface.
-</p>
-
-<strong>Technology & Domain</strong>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/Frontend-0D1117?style=flat-square"/>
-<img src="https://img.shields.io/badge/Web_Design-0D1117?style=flat-square"/>
-<img src="https://img.shields.io/badge/UI%2FUX-0D1117?style=flat-square"/>
-
-<br/><br/>
-
-<a href="https://github.com/hkrajput5306/My-Portfolio">
-  <img src="https://img.shields.io/badge/View_Repository-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<a href="https://github.com/hkrajput5306/My-Portfolio/issues">
-  <img src="https://img.shields.io/badge/Issues-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://skillicons.dev/icons?i=js&theme=dark" height="25"/>
+<img src="https://img.shields.io/badge/Web_Design-00000000?style=flat-square"/>
+<img src="https://img.shields.io/badge/UI%2FUX-00000000?style=flat-square"/>
 
 </td>
 </tr>
 </table>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/hkrajput5306?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories_↗-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+  </a>
+</p>
+
+---
+
 
 <!-- ================= EXPLORE MORE ================= -->
 
