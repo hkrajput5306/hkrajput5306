@@ -2,44 +2,54 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:8A2BE2,100:00D4FF&height=220&section=header&text=YOUR_NAME&fontSize=60&fontColor=8A2BE2&animation=fadeIn" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hey+there+%F0%9F%91%8B+Welcome!;I+build+things+for+the+web;Always+learning%2C+always+shipping" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=00D4FF&center=true&vCenter=true&width=600&lines=%24+whoami;YOUR_ROLE;%24+status+--now;Building+YOUR_PROJECT" alt="terminal intro" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-6A5ACD?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00A8CC?style=for-the-badge&logo=githubpages&logoColor=white)](https://YOUR_WEBSITE)
+[![Email](https://img.shields.io/badge/Email-00A8CC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:00D4FF&height=3" width="100%" alt="" />
+## 👨‍💻 Developer Profile
 
-## ✨ About Me
-
-```yaml
-name: YOUR_NAME
-role: YOUR_ROLE
-building: YOUR_PROJECT
-learning: WHAT_YOU_ARE_LEARNING
-fun_fact: SOMETHING_FUN
+```ts
+const me = {
+  name: "YOUR_NAME",
+  role: "YOUR_ROLE",
+  stack: ["React", "Node.js", "Python"],
+  learning: "WHAT_YOU_ARE_LEARNING",
+  askMeAbout: "YOUR_STRENGTHS",
+};
 ```
 
-## ⚡ Tech Stack
-
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,mysql,mongodb,git,github,vscode&perline=6&theme=dark" alt="tech stack" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,mongodb,git,docker&theme=dark" alt="tech stack" />
 </div>
 
-## 📈 Activity
+## 🏆 Featured Work
 
-<div align="center">
+<details open>
+<summary><b>Project One</b>: short tagline</summary>
+<br>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true" alt="streak" />
+The problem it solves, what you built and the result.
+[Code](https://github.com/YOUR_USERNAME/REPO_1) · [Live demo](https://YOUR_DEMO_LINK)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph" />
+</details>
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" width="100%" alt="contribution snake" />
+<details>
+<summary><b>Project Two</b>: short tagline</summary>
+<br>
 
-</div>
+The problem it solves, what you built and the result.
+[Code](https://github.com/YOUR_USERNAME/REPO_2)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00D4FF&height=120&section=footer" width="100%" alt="footer" />
+</details>
+
+## 🌌 My Contributions in 3D
+
+![3D contributions](./profile-3d-contrib/profile-night-rainbow.svg)
+
+## 🔥 Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
