@@ -257,89 +257,74 @@
 
 <!-- ═══════════════ SELECTED PROJECTS ═══════════════ -->
 
-<h2>Featured Projects ✦</h2>
+<div align="center">
 
-<p>
-  <samp>SELECTED WORK — ENGINEERING, INTELLIGENCE & INNOVATION</samp>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Selected+Projects+%E2%9C%A6;Ideas+turned+into+applications;Built.+Learned.+Improved." alt="Selected Projects" />
 
-<table>
-<tr>
-<td width="42%" align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:A371F7&height=3" width="100%" alt="" />
 
-<a href="https://github.com/hkrajput5306/ExpenseAI">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=ExpenseAI&theme=transparent&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8"/>
-</a>
+</div>
 
-</td>
-<td width="58%">
+<!-- PROJECT 01 -->
+<details open>
+<summary><b>01 · ExpenseAI</b> &nbsp;|&nbsp; <code>AI × FINTECH</code></summary>
+<br/>
+<img align="right" src="https://skillicons.dev/icons?i=react&theme=dark" width="64" alt="React"/>
 
-<sub>01 / ARTIFICIAL INTELLIGENCE · FINTECH</sub>
+AI-powered personal finance assistant combining intelligent financial solutions with modern web development.
 
-### [ExpenseAI ↗](https://github.com/hkrajput5306/ExpenseAI)
+<code>React</code> <code>JavaScript</code> <code>AI Integration</code> <code>FinTech</code>
 
-AI-powered personal finance assistant combining modern web development with artificial intelligence.
+![Last commit](https://img.shields.io/github/last-commit/hkrajput5306/ExpenseAI?style=flat-square&labelColor=161B22&color=58A6FF)
+![Top language](https://img.shields.io/github/languages/top/hkrajput5306/ExpenseAI?style=flat-square&labelColor=161B22&color=A371F7)
+![Stars](https://img.shields.io/github/stars/hkrajput5306/ExpenseAI?style=flat-square&labelColor=161B22&color=F2CC60)
 
-<img src="https://skillicons.dev/icons?i=react,js&theme=dark" height="25"/>
-<img src="https://img.shields.io/badge/AI_Integration-00000000?style=flat-square&logoColor=38BDF8"/>
+<a href="https://github.com/hkrajput5306/ExpenseAI"><img src="https://img.shields.io/badge/View_Code_↗-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View ExpenseAI"/></a>
 
-</td>
-</tr>
+</details>
 
-<tr>
-<td width="42%" align="center">
+<!-- PROJECT 02 -->
+<details>
+<summary><b>02 · Rental-X</b> &nbsp;|&nbsp; <code>SOFTWARE ENGINEERING</code></summary>
+<br/>
+<img align="right" src="https://skillicons.dev/icons?i=java&theme=dark" width="64" alt="Java"/>
 
-<a href="https://github.com/hkrajput5306/Rental-X">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=Rental-X&theme=transparent&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8"/>
-</a>
+Java-based rental management application built around object-oriented programming and business logic.
 
-</td>
-<td width="58%">
+<code>Java</code> <code>OOP</code> <code>Business Logic</code> <code>Rental Management</code>
 
-<sub>02 / SOFTWARE ENGINEERING · JAVA</sub>
+![Last commit](https://img.shields.io/github/last-commit/hkrajput5306/Rental-X?style=flat-square&labelColor=161B22&color=58A6FF)
+![Top language](https://img.shields.io/github/languages/top/hkrajput5306/Rental-X?style=flat-square&labelColor=161B22&color=A371F7)
+![Stars](https://img.shields.io/github/stars/hkrajput5306/Rental-X?style=flat-square&labelColor=161B22&color=F2CC60)
 
-### [Rental-X ↗](https://github.com/hkrajput5306/Rental-X)
+<a href="https://github.com/hkrajput5306/Rental-X"><img src="https://img.shields.io/badge/View_Code_↗-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Rental-X"/></a>
 
-A Java-based rental management application focused on object-oriented programming and business logic.
+</details>
 
-<img src="https://skillicons.dev/icons?i=java&theme=dark" height="25"/>
-<img src="https://img.shields.io/badge/OOP-00000000?style=flat-square"/>
-<img src="https://img.shields.io/badge/Business_Logic-00000000?style=flat-square"/>
+<!-- PROJECT 03 -->
+<details>
+<summary><b>03 · My Portfolio</b> &nbsp;|&nbsp; <code>WEB × BRANDING</code></summary>
+<br/>
+<img align="right" src="https://skillicons.dev/icons?i=js&theme=dark" width="64" alt="JavaScript"/>
 
-</td>
-</tr>
+A personal developer portfolio showcasing my technical skills, projects and professional journey.
 
-<tr>
-<td width="42%" align="center">
+<code>JavaScript</code> <code>Frontend</code> <code>Web Design</code> <code>UI/UX</code>
 
-<a href="https://github.com/hkrajput5306/My-Portfolio">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hkrajput5306&repo=My-Portfolio&theme=transparent&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8"/>
-</a>
+![Last commit](https://img.shields.io/github/last-commit/hkrajput5306/My-Portfolio?style=flat-square&labelColor=161B22&color=58A6FF)
+![Top language](https://img.shields.io/github/languages/top/hkrajput5306/My-Portfolio?style=flat-square&labelColor=161B22&color=A371F7)
+![Stars](https://img.shields.io/github/stars/hkrajput5306/My-Portfolio?style=flat-square&labelColor=161B22&color=F2CC60)
 
-</td>
-<td width="58%">
+<a href="https://github.com/hkrajput5306/My-Portfolio"><img src="https://img.shields.io/badge/View_Code_↗-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View My Portfolio"/></a>
 
-<sub>03 / FRONTEND · PERSONAL BRANDING</sub>
+</details>
 
-### [My Portfolio ↗](https://github.com/hkrajput5306/My-Portfolio)
-
-A digital showcase of my projects, technical skills and professional development journey.
-
-<img src="https://skillicons.dev/icons?i=js&theme=dark" height="25"/>
-<img src="https://img.shields.io/badge/Web_Design-00000000?style=flat-square"/>
-<img src="https://img.shields.io/badge/UI%2FUX-00000000?style=flat-square"/>
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/hkrajput5306?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories_↗-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-  </a>
-</p>
-
----
+<div align="center">
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A371F7,100:58A6FF&height=3" width="100%" alt="" />
+<br/><br/>
+<a href="https://github.com/hkrajput5306?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="All repositories"/></a>
+</div>
 
 
 <!-- ================= EXPLORE MORE ================= -->
