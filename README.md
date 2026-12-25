@@ -26,9 +26,6 @@
 
 <!-- ═══════════════ END OF PROFILE HERO ═══════════════ -->
 
-
-<!-- ==================== NAVIGATION ==================== -->
-
 <!-- ═══════════════ PROFILE NAVIGATION ═══════════════ -->
 
 <p align="center">
@@ -36,25 +33,39 @@
 </p>
 
 <p align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/About-132B38?style=for-the-badge&logo=readme&logoColor=38BDF8" height="32" alt="About"/></a>
+  <a href="#about-me">
+    <img src="https://img.shields.io/badge/ABOUT-132B38?style=flat&logo=readme&logoColor=38BDF8" height="36" alt="About"/>
+  </a>
   &nbsp;&nbsp;
-  <a href="#technology-arsenal"><img src="https://img.shields.io/badge/Tech_Stack-132B38?style=for-the-badge&logo=stackblitz&logoColor=38BDF8" height="32" alt="Tech Stack"/></a>
+  <a href="#technology-arsenal">
+    <img src="https://img.shields.io/badge/TECH_STACK-132B38?style=flat&logo=stackblitz&logoColor=38BDF8" height="36" alt="Tech Stack"/>
+  </a>
   &nbsp;&nbsp;
-  <a href="#featured-projects-"><img src="https://img.shields.io/badge/Projects-132B38?style=for-the-badge&logo=github&logoColor=38BDF8" height="32" alt="Projects"/></a>
+  <a href="#featured-projects-">
+    <img src="https://img.shields.io/badge/PROJECTS-132B38?style=flat&logo=github&logoColor=38BDF8" height="36" alt="Projects"/>
+  </a>
   &nbsp;&nbsp;
-  <a href="#-github-analytics"><img src="https://img.shields.io/badge/Analytics-132B38?style=for-the-badge&logo=googleanalytics&logoColor=38BDF8" height="32" alt="Analytics"/></a>
+  <a href="#-github-analytics">
+    <img src="https://img.shields.io/badge/ANALYTICS-132B38?style=flat&logo=googleanalytics&logoColor=38BDF8" height="36" alt="Analytics"/>
+  </a>
   &nbsp;&nbsp;
-  <a href="#lets-connect-"><img src="https://img.shields.io/badge/Connect-132B38?style=for-the-badge&logo=linkedin&logoColor=38BDF8" height="32" alt="Connect"/></a>
+  <a href="#lets-connect-">
+    <img src="https://img.shields.io/badge/CONNECT-132B38?style=flat&logo=gmail&logoColor=38BDF8" height="36" alt="Connect"/>
+  </a>
 </p>
 
 <!-- ═══════════════ PROFILE METRICS ═══════════════ -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hkrajput5306&label=PROFILE+VIEWS&color=164E63&style=for-the-badge" height="27" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=hkrajput5306&label=Profile+Views&color=164E63&style=flat" height="30" alt="Profile Views"/>
   &nbsp;&nbsp;
-  <a href="https://github.com/hkrajput5306?tab=followers"><img src="https://img.shields.io/github/followers/hkrajput5306?label=Followers&style=for-the-badge&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" height="27" alt="Followers"/></a>
+  <a href="https://github.com/hkrajput5306?tab=followers">
+    <img src="https://img.shields.io/github/followers/hkrajput5306?label=Followers&style=flat&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" height="30" alt="Followers"/>
+  </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/hkrajput5306?tab=repositories"><img src="https://img.shields.io/github/stars/hkrajput5306?label=Stars&style=for-the-badge&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" height="27" alt="Stars"/></a>
+  <a href="https://github.com/hkrajput5306?tab=repositories">
+    <img src="https://img.shields.io/github/stars/hkrajput5306?label=Stars&style=flat&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" height="30" alt="Stars"/>
+  </a>
 </p>
 
 <p align="center">
@@ -62,7 +73,6 @@
 </p>
 
 <!-- ═══════════════ END OF NAVIGATION ═══════════════ -->
-
 
 <!-- ═══════════════ ABOUT ME ═══════════════ -->
 
