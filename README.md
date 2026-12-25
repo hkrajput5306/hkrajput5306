@@ -33,39 +33,25 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">
-    <img src="https://img.shields.io/badge/ABOUT-132B38?style=flat&logo=readme&logoColor=38BDF8" height="42" alt="About"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#technology-arsenal">
-    <img src="https://img.shields.io/badge/TECH_STACK-132B38?style=flat&logo=stackblitz&logoColor=38BDF8" height="42" alt="Tech Stack"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#featured-projects-">
-    <img src="https://img.shields.io/badge/PROJECTS-132B38?style=flat&logo=github&logoColor=38BDF8" height="42" alt="Projects"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#-github-analytics">
-    <img src="https://img.shields.io/badge/ANALYTICS-132B38?style=flat&logo=googleanalytics&logoColor=38BDF8" height="42" alt="Analytics"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#lets-connect-">
-    <img src="https://img.shields.io/badge/CONNECT-132B38?style=flat&logo=gmail&logoColor=38BDF8" height="42" alt="Connect"/>
-  </a>
+  <a href="#about-me"><img width="130" height="42" src="https://img.shields.io/badge/ABOUT-132B38?style=flat&logo=readme&logoColor=38BDF8" alt="About"/></a>
+  &nbsp;&nbsp;
+  <a href="#technology-arsenal"><img width="165" height="42" src="https://img.shields.io/badge/TECH_STACK-132B38?style=flat&logo=stackblitz&logoColor=38BDF8" alt="Tech Stack"/></a>
+  &nbsp;&nbsp;
+  <a href="#featured-projects-"><img width="150" height="42" src="https://img.shields.io/badge/PROJECTS-132B38?style=flat&logo=github&logoColor=38BDF8" alt="Projects"/></a>
+  &nbsp;&nbsp;
+  <a href="#-github-analytics"><img width="155" height="42" src="https://img.shields.io/badge/ANALYTICS-132B38?style=flat&logo=googleanalytics&logoColor=38BDF8" alt="Analytics"/></a>
+  &nbsp;&nbsp;
+  <a href="#lets-connect-"><img width="145" height="42" src="https://img.shields.io/badge/CONNECT-132B38?style=flat&logo=gmail&logoColor=38BDF8" alt="Connect"/></a>
 </p>
 
 <!-- ═══════════════ PROFILE METRICS ═══════════════ -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hkrajput5306&label=Profile+Views&color=164E63&style=flat" height="34" alt="Profile Views"/>
+  <img width="200" height="36" src="https://komarev.com/ghpvc/?username=hkrajput5306&label=Profile+Views&color=164E63&style=flat" alt="Profile Views"/>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/hkrajput5306?tab=followers">
-    <img src="https://img.shields.io/github/followers/hkrajput5306?label=Followers&style=flat&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" height="34" alt="Followers"/>
-  </a>
+  <a href="https://github.com/hkrajput5306?tab=followers"><img width="180" height="36" src="https://img.shields.io/github/followers/hkrajput5306?label=Followers&style=flat&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" alt="Followers"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/hkrajput5306?tab=repositories">
-    <img src="https://img.shields.io/github/stars/hkrajput5306?label=Stars&style=flat&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" height="34" alt="Stars"/>
-  </a>
+  <a href="https://github.com/hkrajput5306?tab=repositories"><img width="145" height="36" src="https://img.shields.io/github/stars/hkrajput5306?label=Stars&style=flat&color=164E63&labelColor=161F29&logo=github&logoColor=38BDF8" alt="Stars"/></a>
 </p>
 
 <p align="center">
